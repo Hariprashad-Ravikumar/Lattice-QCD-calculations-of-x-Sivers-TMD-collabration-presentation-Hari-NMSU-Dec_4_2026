@@ -7,9 +7,9 @@
     \begin{column}{0.53\textwidth}
       \begin{block}{Results}
         \begin{itemize}
-          \item The $x$-dependence of the isovector ($u-d$) Sivers shift can be computed from lattice QCD: scan the full $\bvec\tcdot P$ with off-axis staples, model with a Fourier-transformable power law, extrapolate $\zetahat\to\infty$.
+          \item The $x$-dependence of the isovector ($u-d$) Sivers shift can be computed from lattice QCD: scan the full $\bvec\tcdot P$ with off-axis staples, model with a coupled power law, extrapolate $\zetahat\to\infty$.
           \item $\vec v_T\perp\vec b_T$ satisfies the kinematic constraint; symmetry improvement and interpolation give the off-axis staples.
-          \item Gaussian ansatz excluded; a coupled power law describes all three amplitudes.
+          \item Gaussians fit worse; separable exponentials fit well but give a poorly determined transform. We adopt a coupled power law with $c>d$ imposed.
           \item At $|\vprp b|=0.34$ fm, $\langle k_y\rangle_{TU}$ peaks near $0.21$ GeV at small $x$; close to factorized in $x$ and $|\vprp b|$ (5.7--7.6\%). Overall sign flips between SIDIS/DY.
         \end{itemize}
       \end{block}
@@ -18,6 +18,7 @@
       \begin{alertblock}{Limitations}
         \begin{itemize}
           \item Bands statistical (Jackknife); model dependence explored, not propagated.
+          \item Model choices: $c>d$; $\eta$ dependence only in $\tAmp_{2B}^{\text{Re}}$ (chosen by $r$, not by $\chi^2$).
           \item Small $x$ depends on the fitted large-$\bvec\tcdot P$ tail.
           \item $\eta\to\infty$ through the asymptotic $c(\eta)$ model; $\zetahat\to\infty$ by extrapolation ($\zetahat\le0.79$).
           \item One ensemble: no continuum, volume or quark-mass study.

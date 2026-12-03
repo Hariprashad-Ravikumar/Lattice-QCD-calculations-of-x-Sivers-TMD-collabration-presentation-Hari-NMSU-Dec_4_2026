@@ -254,350 +254,271 @@ This is a statement about the $b^2$ dependence in the measured window. The $P\cd
 \end{block}
 \end{frame}
 
-% Fitting methodology 12/32
-\begin{frame}{Separable profiles for $\tAmp_{2B}^{\text{Re}}$: constant longitudinal coefficient}
-\small
-\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}L(P\cdot b)\,T(b).\]
-\centering\renewcommand{\arraystretch}{1.5}
+% ===== P_L=-2 fit story (paper Tables V-XI, XXI; Figs. 9-12, 30) =====
+\begin{frame}{Gaussian ans\"atze with $\eta$-dependent widths ($P_L=-2$)}
+\small\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\exp\big[-c(\eta)\,(b_LP_L)^2-d(\eta)\,b^2\big]\]
+\small\centering\renewcommand{\arraystretch}{1.25}
 \begin{tabular}{llcc}
-\toprule $L(P\cdot b)$ & $T(b)$ & $c$ & $\chi^2/\mathrm{DoF}$ \\
+\toprule
+$c(\eta)$ & $d(\eta)$ & $c$ & $\chi^2/\mathrm{dof}$ \\
 \midrule
-$e^{-c|P\cdot b|}$ & $e^{-d|b|}$ & $-0.0021(76)$ & 2.157 \\
-$e^{-c|P\cdot b|}$ & $e^{-db^2}$ & $0.0199(73)$ & 4.983 \\
-$e^{-c|P\cdot b|}$ & $(1+db^2)^{-j}$ & $-0.0089(84)$ & 1.905 \\
-$e^{-c(P\cdot b)^2}$ & $e^{-d|b|}$ & $-0.0018(17)$ & 2.124 \\
-$e^{-c(P\cdot b)^2}$ & $(1+db^2)^{-j}$ & $-0.0015(16)$ & 1.909 \\
-\bottomrule\end{tabular}
+$c$ & $d$ & $-0.0017(7)$ & $1.91(19)$ \\
+$c$ & $d(1-k_{d1}/\eta)$ & $-0.0012(7)$ & $1.57(17)$ \\
+$c$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt\eta)$ & $-0.0011(7)$ & $1.56(17)$ \\
+$c(1-k_{c1}/\eta)$ & $d$ & $0.017(3)$ & $1.74(18)$ \\
+$c(1-k_{c1}/\eta)$ & $d(1-k_{d1}/\eta)$ & $0.002(4)$ & $1.58(17)$ \\
+$c(1+k_{c1}/\eta-k_{c2}/\sqrt\eta)$ & $d(1-k_{d1}/\eta)$ & $0.088(40)$ & $1.57(17)$ \\
+\bottomrule
+\end{tabular}
+
+\small
 \begin{itemize}
-\item Preliminary fits use only $\tAmp_{2B}^{\text{Re}}$, $P_L=-1$, and the standard cuts.
-\item The Gaussian transverse profile fits poorly. In the other four cases, the fitted longitudinal coefficient is consistent with zero and centrally negative.
-\item A decaying longitudinal profile requires positive $c$.
+\item The Fourier transform to $x$ needs $c>0$; with constant $c$ it is negative.
+\item The Gaussian family reaches $\chi^2/\mathrm{dof}=1.56$ at best, against $1.10$--$1.24$ for power-law forms.
+\item Fits to $\tAmp_{2B}^{\text{Re}}$ alone, correlated $\chi^2$.
 \end{itemize}
 \end{frame}
 
-% Fitting methodology 13/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: longitudinal coefficient depending on $\eta$}
-\small
-\[ L(P\cdot b)=e^{-c(\eta)|P\cdot b|}\ \text{or}\ e^{-c(\eta)(P\cdot b)^2},\qquad c(\eta)\longrightarrow c\quad(\eta\to\infty).\]
-\centering\renewcommand{\arraystretch}{1.5}
+\begin{frame}{Separable profiles for $\tAmp_{2B}^{\text{Re}}$: constant $c$ ($P_L=-2$)}
+\small\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\,L(b_LP_L)\,T(|\vect b|),\qquad b^2=b_L^2+b_T^2\]
+\footnotesize\centering\renewcommand{\arraystretch}{1.2}
 \begin{tabular}{llcc}
-\toprule Longitudinal profile $L(P\cdot b)$ & Transverse profile & Asymptotic $c$ & $\chi^2/\mathrm{DoF}$ \\
+\toprule
+Longitudinal $L$ & Transverse $T$ & $c$ & $\chi^2/\mathrm{dof}$ \\
 \midrule
-$e^{-c|P\cdot b|}$ & Exponential & $0.51(12)$ & 1.576 \\
-$e^{-c|P\cdot b|}$ & Gaussian & $0.53(13)$ & 4.384 \\
-$e^{-c|P\cdot b|}$ & Power law & $0.49(12)$ & 1.318 \\
-$e^{-c(P\cdot b)^2}$ & Exponential & $0.114(30)$ & 1.546 \\
-$e^{-c(P\cdot b)^2}$ & Power law & $0.110(29)$ & 1.353 \\
-\bottomrule\end{tabular}
+$e^{-c|b_LP_L|}$ & $e^{-d|\vect b|}$ & $-0.0126(49)$ & $1.25(15)$ \\
+$e^{-c|b_LP_L|}$ & $e^{-db^2}$ & $0.0010(49)$ & $1.95(19)$ \\
+$e^{-c|b_LP_L|}$ & $(1+db^2)^{-j_T}$ & $-0.0140(50)$ & $1.27(15)$ \\
+$e^{-c(b_LP_L)^2}$ & $e^{-d|\vect b|}$ & $-0.00123(54)$ & $1.26(15)$ \\
+$e^{-c(b_LP_L)^2}$ & $e^{-db^2}$ & $-0.00169(68)$ & $1.91(19)$ \\
+$e^{-c(b_LP_L)^2}$ & $(1+db^2)^{-j_T}$ & $-0.00102(58)$ & $1.29(15)$ \\
+$[1+c(b_LP_L)^2]^{-j}$ & $e^{-d|\vect b|}$ & $0.017(13)$ & $1.25(15)$ \\
+$[1+c(b_LP_L)^2]^{-j}$ & $e^{-db^2}$ & $-0.00359(28)$ & $1.90(19)$ \\
+$[1+c(b_LP_L)^2]^{-j}$ & $(1+db^2)^{-j_T}$ & $0.046(64)$ & $1.27(15)$ \\
+\bottomrule
+\end{tabular}
+
+\footnotesize
 \begin{itemize}
-\item The embedded fit table uses $c(\eta)=c(1-k_1/\eta-k_2/\eta^2)$; fitted $k_2$ values are negative.
+\item Gaussian transverse profiles fit poorly ($1.90$--$1.95$ against $1.25$--$1.29$).
+\item For $[1+c(b_LP_L)^2]^{-j}$ with $e^{-d|\vect b|}$ or $(1+db^2)^{-j_T}$, $j<0$: the longitudinal factor is flat.
+\item Constant $c$: either no Fourier transform, or one the fit does not determine.
 \end{itemize}
-\vspace{2mm}
-\centering\textbf{\textcolor{red}{Propagating this ansatz to the other amplitudes and the global simultaneous fit failed!}}
 \end{frame}
 
-% Fitting methodology 14/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: systematic Gaussian test, 16 width combinations}
-\[
-\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\exp[-c(\eta)(b_LP_L)^2-d(\eta)(b_L^2+b_T^2)].
-\]
+\begin{frame}{Separable profiles: $\eta$-dependent $c$ ($P_L=-2$)}
+\small Longitudinal--transverse: E exponential, P power law. Each entry: $c$;\ \ $\chi^2/\mathrm{dof}$.\\[2mm]
+\small\centering\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lccc}
+\toprule
+$c(\eta)$ & E--E & E--P & P--E \\
+\midrule
+constant & $-0.013(5)$;\ \ $1.25$ & $-0.014(5)$;\ \ $1.27$ & $0.017(13)$;\ \ $1.25$ \\
+$c(1-k_1/\eta)$ & $0.124(22)$;\ \ $1.05$ & $0.124(22)$;\ \ $1.07$ & $0.20(55)$;\ \ $1.09$ \\
+$c(1-k_1/\sqrt\eta)$ & $0.243(40)$;\ \ $1.05$ & $0.243(41)$;\ \ $1.07$ & $0.35(94)$;\ \ $1.08$ \\
+$c(1-k_1/\eta-k_2/\eta^2)$ & $0.150(83)$;\ \ $1.06$ & $0.142(83)$;\ \ $1.08$ & $2.8(96)$;\ \ $1.08$ \\
+cubic in $1/\eta$ & $1.27(59)$;\ \ $1.04$ & $1.29(59)$;\ \ $1.06$ & $0.2(66)\times10^5$;\ \ $1.03$ \\
+\bottomrule
+\end{tabular}
+
+\small
 \begin{itemize}
-\item For $q=c,d$, independently choose
-\[
-q(\eta)\in\left\{q,\ q\left(1-\frac{k_1}{\eta}\right),\ q\left(1+\frac{k_1}{\eta}-\frac{k_2}{\sqrt\eta}\right),\ q\left(1-\frac{k_1}{\eta}-\frac{k_2}{\eta^2}\right)\right\}.
-\]
-The two widths have independent parameters: $4\times4=16$ combinations.
-\item Use the same $P_L=-1$ data, spatial cut, staple window, and Jackknife analysis.
+\item An $\eta$-dependent $c$ gives $c>0$ in E--E and E--P.
+\item This $c$ is the $\eta\to\infty$ value; for E--E with $c(1-k_1/\eta)$ the effective coefficient runs from about $-0.002$ ($\eta=6$) to $0.05$ ($\eta=10$).
 \end{itemize}
-\small\centering
-\begin{tabular}{lcc}
-\toprule Representative case & Longitudinal coefficient & $\chi^2/\mathrm{DoF}$ \\
-\midrule Constant $c,d$ & $c=0.0005\pm0.0018$ & 5.197 \\
-$c(1-k_1/\eta)$; constant $d$ & $c=0.0397(89)$ & 4.648 \\
-\bottomrule\end{tabular}
-\medskip
-\begin{block}{Selection needs both fit quality and a controlled tail}
-Allowing width dependence does not rescue the Gaussian family: the comparison in this work finds poorer fits and unstable or nonpositive longitudinal widths in many candidates.
+\end{frame}
+
+\begin{frame}{Carrying the better-determined forms to all three amplitudes}
+\small
+\begin{block}{Selection on $\tAmp_{2B}^{\text{Re}}$}
+Keep E--E and E--P with $c(1-k_1/\eta)$ and $c(1-k_1/\sqrt\eta)$; also keep $c(1-k_1/\eta-k_2/\eta^2)$ (less well determined: $c=0.150(83)$). Drop the cubic form and P--E.
+\end{block}
+\begin{block}{Same profiles for the other two amplitudes, following their parity in $P\cdot b$}
+\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}LT,\qquad \tAmp_{2B}^{\text{Im}}=a''\,(b_LP_L)\,e^{-f\eta}L''T'',\qquad \tAmp_{12B}^{\text{Re}}=-a'\,e^{-f\eta}L'T'\]
+$\tAmp_{2B}^{\text{Re}}$, $\tAmp_{12B}^{\text{Re}}$ even and $\tAmp_{2B}^{\text{Im}}$ odd in $P\cdot b$. In the two added amplitudes $c$ is either constant or has the same $\eta$ form.
+\end{block}
+\begin{block}{Simultaneous fit}
+One common $f$ for all three amplitudes, full Jackknife covariance. $e^{-f\eta}$ cancels in the Sivers ratio.
 \end{block}
 \end{frame}
 
-% Fitting methodology 15/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: power-law candidates, fit quality and Fourier profiles}
-\begin{columns}[c]
-\begin{column}{0.54\textwidth}
-\small
-\[
-\tAmp_{2B}^{\text{Re}}=\frac{a\,e^{-f\eta}}{[1+(d+c(\eta))b_L^2+db_T^2]^j}.
-\]
-\scriptsize\centering\renewcommand{\arraystretch}{1.35}\setlength{\tabcolsep}{3pt}
-\begin{tabular}{clccc}
-\toprule & $c(\eta)$ & $c$ & $\chi^2/\mathrm{DoF}$ & AIC \\
+\begin{frame}{Simultaneous separable fits at $P_L=-2$ (selected models)}
+\footnotesize\centering\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{llccc}
+\toprule
+$\tAmp_{2B}^{\text{Re}}$: $L$, $T$, $c(\eta)$ & $c$ in other two & $\chi^2/\mathrm{dof}$ & $c$ of $\tAmp_{2B}^{\text{Im}}$ & $c$ of $\tAmp_{12B}^{\text{Re}}$ \\
 \midrule
-(1) & $c$ & $0.0218(44)$ & 24.778 & 5461.17 \\
-(2) & $c(1-k_1/\eta)$ & $0.078(14)$ & 2.113 & 474.746 \\
-(3) & $c(1-k_1/\eta-k_2/\eta^2)$ & $0.146(51)$ & 1.568 & 355.799 \\
-(4) & $c(1-k_1/\eta-k_2/\eta^2-k_3/\eta^3)$ & $0.093(18)$ & 1.575 & 357.703 \\
-\bottomrule\end{tabular}
+(1) Gaussian, exp., quad. & constant & $2.01(11)$ & $0.367(51)$ & $0.0021(21)$ \\
+(3) exp., exp., quad. & constant & $0.956(75)$ & $-0.001(14)$ & $0.007(14)$ \\
+(6) exp., exp., $1/\eta$ & same $\eta$ form & $0.893(73)$ & $0.124(29)$ & $0.060(60)$ \\
+(9) exp., power, $1/\eta$ & constant & $0.926(75)$ & $0.006(13)$ & $-0.011(16)$ \\
+(12) exp., power, $1/\sqrt\eta$ & same $\eta$ form & $0.879(73)$ & $0.235(49)$ & $0.092(74)$ \\
+\midrule Coupled power law ($c>d$ imposed) & constant & $1.197(85)$ & $0.1346(69)$ & $0.0769(54)$ \\
+\bottomrule
+\end{tabular}
+
+\small
+\begin{itemize}
+\item Exponential-in-$|P\cdot b|$ models fit well, with \textbf{lower} $\chi^2/\mathrm{dof}$ than the coupled power law.
+\item But $c$ of $\tAmp_{12B}^{\text{Re}}$ is consistent with zero in all of them, so its transform is poorly determined or does not exist.
+\item Model 12: $\tilde f_{1T}^{\perp(1)}(x=0.2)=0.224(116)$. The data do not exclude these forms.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The model we adopt: a coupled power law}
+\small
+\begin{align*}
+\tAmp_{2B}^{\text{Re}}&=\frac{a\,e^{-f\eta}}{[1+(d+c\,g(\eta))\,b_L^2+d\,b_T^2]^{j}},&
+\tAmp_{2B}^{\text{Im}}&=\frac{a''\,b_L\,e^{-f\eta}}{[1+(c''+d'')\,b_L^2+d''b_T^2]^{j''}},&
+\tAmp_{12B}^{\text{Re}}&=\frac{-a'\,e^{-f\eta}}{[1+(c'+d')\,b_L^2+d'b_T^2]^{j'}}
+\end{align*}
+\begin{itemize}
+\item One denominator couples the longitudinal and transverse separations; the transform over $P\cdot b$ exists for $c>0$ (and large enough $j$).
+\item \textbf{$c>d$ is imposed in the fit}; it is not something the data show. For $\tAmp_{2B}^{\text{Im}}$ and $\tAmp_{12B}^{\text{Re}}$ the fit sits close to $c=d$.
+\item With it, $\tilde f_{1T}^{\perp(1)}(x=0.2)=0.468(26)$ and $\langle k_y\rangle_{TU}=0.161(10)$ GeV.
+\item $\chi^2/\mathrm{dof}=1.197(85)$: the choice rests on a determined transform, not on fit quality.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Fixed-$\eta$ (slice) fits: $c$ and $d$ of $\tAmp_{2B}^{\text{Re}}$}
+\centering
+\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/cd_ReA2B_c.pdf}\hfill\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/cd_ReA2B_d.pdf}
+
+\small
+\begin{itemize}
+\item $a$, $f$, $j$ fixed from a fit to all $\eta$; then $c$, $d$ fitted slice by slice.
+\item $c$ rises with $\eta$: slope $0.0054(19)$ ($2.8\sigma$).
+\item Slope of $d$ is consistent with zero, but the straight line does not describe $d$ ($\chi^2/\mathrm{dof}=4.3$).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Slice fits: $\tAmp_{12B}^{\text{Re}}$ (top) and $\tAmp_{2B}^{\text{Im}}$ (bottom)}
+\centering
+\includegraphics[width=0.29\textwidth]{figures/paper/fits_P2/cd_ReA12B_c.pdf}\hspace{4mm}\includegraphics[width=0.29\textwidth]{figures/paper/fits_P2/cd_ReA12B_d.pdf}\\
+\includegraphics[width=0.29\textwidth]{figures/paper/fits_P2/cd_ImA2B_c.pdf}\hspace{4mm}\includegraphics[width=0.29\textwidth]{figures/paper/fits_P2/cd_ImA2B_d.pdf}\\
+\footnotesize All four slopes are within $1.2\sigma$ of zero. The data are noisier: $\eta$ dependence is not resolved, and not excluded.
+\end{frame}
+
+\begin{frame}{$\eta$ dependence of $c$: fits to $\tAmp_{2B}^{\text{Re}}$ alone, all $\eta$}
+\small\centering\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{lcccc}
+\toprule
+$c(\eta)$ & $c$ & $k_1$ & $k_2$ & $\chi^2/\mathrm{dof}$ \\
+\midrule
+$c$ & $-0.0085(31)$ & & & $1.24(15)$ \\
+$c(1-k_1/\eta)$ & $0.046(14)$ & $6.31(36)$ & & $1.12(14)$ \\
+$c(1-k_1/\eta-k_2/\eta^2)$ & $0.054(42)$ & $7.2(40)$ & $-6(25)$ & $1.12(14)$ \\
+$c(1-k_1/\eta+k_2/\sqrt\eta)$ & $0.10(13)$ & $-0.5(77)$ & $-2.7(31)$ & $1.12(14)$ \\
+cubic in $1/\eta$ & $0.85(44)$ & $20.37(52)$ & $-140.2(61)$ & $1.10(14)$ \\
+\bottomrule
+\end{tabular}
+
+\small
+\begin{itemize}
+\item A constant $c$ is worse and negative: no Fourier transform.
+\item The $\eta$-dependent forms fit alike, but give a wide range of asymptotic $c$, hence of widths in $x$.
+\item The data alone do not select the form of $c(\eta)$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Four forms of $c(\eta)$, two variants}
+\small\centering\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{ll}
+\toprule
+Form & $g(\eta)$ in $c\,g(\eta)$ \\
+\midrule
+constant & $1$ \\
+linear (in $1/\eta$) & $1-k_1/\eta$ \\
+square root & $1-k_1/\sqrt\eta$ \\
+quadratic (in $1/\eta$) & $1-k_1/\eta-k_2/\eta^2$ \\
+\bottomrule
+\end{tabular}
+
+\small
+\begin{itemize}
+\item \textbf{Variant A:} $g(\eta)$ only in $\tAmp_{2B}^{\text{Re}}$; $c$ constant in $\tAmp_{2B}^{\text{Im}}$ and $\tAmp_{12B}^{\text{Re}}$.
+\item \textbf{Variant B:} the same form of $g$ in all three amplitudes, each with its own $c$ and $k_i$.
+\item Constant A and B coincide: seven distinct simultaneous fits, each with common $f$ and $c>d$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Variant A against B: $\tilde f_1^{(0)}(x)$ and the Sivers shift ($b^2=9a^2$)}
+\centering\small\setlength{\tabcolsep}{2pt}\begin{tabular}{ccc}
+Quadratic A & Square root A & Quadratic B \\
+\includegraphics[trim=687 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_A.pdf} &
+\includegraphics[trim=687 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_sqrt_A.pdf} &
+\includegraphics[trim=687 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_B.pdf}\\
+\includegraphics[trim=345 0 336 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_A.pdf} &
+\includegraphics[trim=345 0 336 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_sqrt_A.pdf} &
+\includegraphics[trim=345 0 336 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_B.pdf}
+\end{tabular}
+\\[1mm]\footnotesize B has more weight at $x<0$ (antiquarks) relative to $x>0$. In A, the sharp step at $x\approx0$ comes from $\tAmp_{2B}^{\text{Im}}$. Vertical scales differ.
+\end{frame}
+
+\begin{frame}{Comparison of the seven simultaneous fits ($P_L=-2$)}
+\small\centering\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{llccc}
+\toprule
+Variant & $g(\eta)$ & $\chi^2/\mathrm{dof}$ & $r$ & $r_{0.2}$ \\
+\midrule
+A, B & constant & $2.263(117)$ & $0.401(16)$ & $0.439$ \\
+A & linear & $1.378(91)$ & $0.301(19)$ & $0.436$ \\
+A & square root & $1.185(85)$ & $0.332(18)$ & $0.465$ \\
+\rowcolor{blue!10} A & quadratic & $1.197(85)$ & $0.335(18)$ & $0.553$ \\
+B & linear & $1.256(85)$ & $0.571(14)$ & $0.595$ \\
+B & square root & $1.057(79)$ & $0.597(41)$ & $0.569$ \\
+B & quadratic & $1.078(80)$ & $0.703(59)$ & $0.660$ \\
+\bottomrule
+\end{tabular}
+\footnotesize\[r=\int_{-1}^{0}\!dx\,\tilde f_1^{(0)}\Big/\int_{0}^{1}\!dx\,\tilde f_1^{(0)};\qquad r_{0.2}:\ \text{same with}\ |x|\ge0.2\]
+
 \footnotesize
 \begin{itemize}
-\item Staple dependence in $c$ improves the fit; additional freedom in $d$ is not supported by the comparison.
-\item Several candidates have similar fit quality but different asymptotic Fourier widths.
-\item Compare AIC and Fourier behavior as well as $\chi^2/\mathrm{DoF}$; values shown are those obtained in this work.
+\item \textbf{Variant B fits somewhat better} than A for every form.
+\item We choose A because of the smaller $r$ (small antiquark contribution expected); much of the difference comes from $|x|\lesssim0.2$.
+\item Constant $c$ is clearly worse.
 \end{itemize}
-\end{column}
-\begin{column}{0.44\textwidth}\centering
-\begin{minipage}[t]{0.48\linewidth}\centering
-\includegraphics[width=\linewidth,trim=780 850 5 114,clip]{A2BfitFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\tiny (1) $c$}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.48\linewidth}\centering
-\includegraphics[width=\linewidth,trim=780 682 5 282,clip]{A2BfitFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\tiny (2) $c(1-k_1/\eta)$}
-\end{minipage}\\[2mm]
-\begin{minipage}[t]{0.48\linewidth}\centering
-\includegraphics[width=\linewidth,trim=780 512 5 455,clip]{A2BfitFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\tiny (3) $c(1-k_1/\eta-k_2/\eta^2)$}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.48\linewidth}\centering
-\includegraphics[width=\linewidth,trim=780 344 5 622,clip]{A2BfitFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\tiny (4) $c(1-k_1/\eta-\dots-k_3/\eta^3)$}
-\end{minipage}\\[2mm]
-{\scriptsize Fourier transform in $x$ ($\eta\to\infty$) of each candidate}
-\end{column}
-\end{columns}
 \end{frame}
 
-% Fitting methodology 16/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: further candidates, similar fits, wider Fourier profiles}
-\begin{columns}[c]
-\begin{column}{0.63\textwidth}
-\small\setlength{\jot}{0pt}\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
-\begin{align*}
-c_5(\eta)&=c\left(1-\frac{k_1}{\eta}-\frac{k_2\log\eta}{\eta}\right),\\
-c_6(\eta)&=c\left(1-\frac{k_1}{\eta}+\frac{k_2}{\sqrt\eta}\right),\\
-c_7(\eta)&=c\left(1-\frac{k_1}{\eta}+\frac{k_2\log\eta}{\sqrt\eta}\right).
-\end{align*}
-\centering\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{cccc}
-\toprule & $c$ & $\chi^2/\mathrm{DoF}$ & AIC \\
-\midrule $c_5$ & $0.240(89)$ & 1.56865 & 355.966 \\
-$c_6$ & $0.43(17)$ & 1.56911 & 356.065 \\
-$c_7$ & $0.81(32)$ & 1.56961 & 356.175 \\
-\bottomrule\end{tabular}
-\end{column}
-\begin{column}{0.35\textwidth}\centering
-\includegraphics[width=\linewidth,height=0.17\textheight,keepaspectratio,trim=780 551 5 113,clip]{A2Bfit_widerFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\scriptsize $c_5$: asymptotic $c=0.240(89)$}\\[1mm]
-\includegraphics[width=\linewidth,height=0.17\textheight,keepaspectratio,trim=780 389 5 286,clip]{A2Bfit_widerFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\scriptsize $c_6$: asymptotic $c=0.43(17)$}\\[1mm]
-\includegraphics[width=\linewidth,height=0.17\textheight,keepaspectratio,trim=780 188 5 472,clip]{A2Bfit_widerFT_eta_Asymptotic_P1.pdf}\\[-1mm]
-{\scriptsize $c_7$: asymptotic $c=0.81(32)$}
-\end{column}
-\end{columns}
+\begin{frame}{Baseline: quadratic A, simultaneous fit at $P_L=-2$}
+\small\centering\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lccc}
+\toprule
+ & $\tAmp_{2B}^{\text{Re}}$ & $\tAmp_{2B}^{\text{Im}}$ & $\tAmp_{12B}^{\text{Re}}$ \\
+\midrule
+$a$ & $3.9833(80)$ & $0.368(12)$ & $0.632(19)$ \\
+$c$ & $0.166(35)$ & $0.1346(69)$ & $0.0769(54)$ \\
+$d$ & $0.1020(46)$ & $0.1305(67)$ & $0.0741(52)$ \\
+$j$ & $2.061(20)$ & $1.141(20)$ & $2.0141(69)$ \\
+$k_1,\ k_2$ & $12.305(14),\ -36.1919(27)$ & --- & --- \\
+$f$ & \multicolumn{3}{c}{$0.5357(66)$ (common)} \\
+\bottomrule
+\end{tabular}
+
 \small
 \begin{itemize}
-\item Nearly identical fit quality, but different asymptotic Fourier widths. The common scales remain near $a=4$, $j=2$, $f=0.5$.
-\item Resolve this ambiguity using fixed-$\eta$ diagnostics and physical selection checks.
+\item $\chi^2/\mathrm{dof}=1.197(85)$. Gaussian priors; $k_1,k_2$ are set mainly by the priors.
+\item Square root A is equivalent in $\chi^2/\mathrm{dof}$ and $r$: the spread among forms is a model systematic.
 \end{itemize}
 \end{frame}
 
-% Fitting methodology 17/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: sequential fixed-$\eta$ fits isolate the width parameters}
-\begin{columns}[c]
-\begin{column}{0.55\textwidth}\centering
-\includegraphics[width=\linewidth]{LorentzianFixedA_P-1_b3.pdf}
-\end{column}
-\begin{column}{0.43\textwidth}\small
-\[
-\tAmp_{2B}^{\text{Re}}=\frac{4e^{-0.5\eta}}{[1+(c+d)b_L^2+db_T^2]^2}.
-\]
-\begin{itemize}
-\item Fix $a=4$, $j=2$, and the benchmark staple factor; fit $c,d$ separately on each $\eta$ slice.
-\item Extracted $c$ changes from $-0.0052(18)$ at $\eta=6$ to $0.0121(105)$ at $\eta=10$.
-\item Extracted $d$ stays near $0.10$.
-\item These slice fits diagnose the structure; they do not replace the final simultaneous fit.
-\end{itemize}
-\end{column}\end{columns}
+\begin{frame}{Fourier transforms in $x$ at $P_L=-2$, $b^2=9a^2$}
+\centering
+\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_ReA2B.pdf}\hfill\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_ImA2B.pdf}
 \end{frame}
 
-% Fitting methodology 18/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: ten asymptotic candidates for $c(\eta)$}
-\centering\includegraphics[width=0.98\linewidth,height=0.72\textheight,keepaspectratio]{A2B_c_eta_AllAsymptoticModels_P1.pdf}
-
-\small Several forms describe the five measured staple slices similarly. The selected form is
-$c_2(\eta)=c(1-k_1/\eta-k_2/\eta^2)$; selection also uses the transformed distributions and Mellin-moment check.
+\begin{frame}{$\tilde f_1^{(0)}$ and $\tilde f_{1T}^{\perp(1)}$ at $P_L=-2$, $b^2=9a^2$}
+\centering
+\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_f1.pdf}\hfill\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_f1T.pdf}
 \end{frame}
 
-% Fitting methodology 19/32
-\begin{frame}{$\tAmp_{2B}^{\text{Re}}$: keep $d$ independent of $\eta$}
-\begin{columns}[c]
-\begin{column}{0.56\textwidth}\centering
-\includegraphics[width=\linewidth,height=0.65\textheight,keepaspectratio]{A2B_d_eta_Independence_P1.pdf}
-\end{column}
-\begin{column}{0.42\textwidth}
-\[d(\eta)=d_0+s\eta\]
-\[s=0.00122(87)\]
-\[d_0=0.0889(60),\quad\chi^2/\mathrm{DoF}=0.22\]
-\begin{itemize}
-\item The slope is within $1.4\sigma$ of zero.
-\item An attempted asymptotic fit did not converge.
-\item Keep $d$ constant to avoid unsupported extra parameters.
-\end{itemize}
-\end{column}\end{columns}
+\begin{frame}{Sivers shift at $P_L=-2$, $b^2=9a^2$}
+\centering
+\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_ky.pdf}\hfill\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_xky.pdf}
+\\[2mm]\small Integrated over $x$: $0.234(14)$ GeV. Jackknife bands (statistical).
 \end{frame}
 
-% Fitting methodology 20/32
-\begin{frame}{$\tAmp_{12B}^{\text{Re}}$: stability of $c$ and $d$}
-\begin{columns}[c]
-\begin{column}{0.49\textwidth}\centering\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{ReA12B_c_eta_Independence_P1.pdf}\end{column}
-\begin{column}{0.49\textwidth}\centering\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{ReA12B_d_eta_Independence_P1.pdf}\end{column}
-\end{columns}
-\small
-\[\tAmp_{12B}^{\text{Re}}=\frac{-0.658\,e^{-0.4702\eta}}{[1+(c+d)b_L^2+db_T^2]^{2.0054}},\qquad s_c=-0.0112(131),\quad s_d=0.0052(48).\]
-\begin{itemize}
-\item Sequential fixed-$\eta$ fits: $c$ and $d$ are fitted on each $\eta$ slice with the benchmark numerator and power fixed.
-\item Slice $\chi^2/\mathrm{DoF}$ ranges from $0.468$ to $0.860$.
-\item Both slopes are consistent with zero at about $1\sigma$; retain constant $c,d$.
-\end{itemize}
+\begin{frame}{$P_L=-2$: dependence on $x$ and $b^2/a^2$}
+\centering\includegraphics[height=0.76\textheight]{figures/paper/fits_P2/FT_xdep_3D_A2B_A12B_bmin3_eta610_PL-2.pdf}
 \end{frame}
 
-% Fitting methodology 21/32
-\begin{frame}{$\tAmp_{2B}^{\text{Im}}$: noisier width estimates}
-\begin{columns}[c]
-\begin{column}{0.49\textwidth}\centering\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{ImA2B_c_eta_Independence_P1.pdf}\end{column}
-\begin{column}{0.49\textwidth}\centering\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{ImA2B_d_eta_Independence_P1.pdf}\end{column}
-\end{columns}
-\small
-\[\tAmp_{2B}^{\text{Im}}=\frac{0.267\,b_L\,e^{-0.4702\eta}}{[1+(c+d)b_L^2+db_T^2]^{1.108}},\qquad s_c=0.0765(350),\quad s_d=-0.0316(219).\]
-\begin{itemize}
-\item Slice fits fix the numerator and power as above and fit $c$, $d$ on each $\eta$ slice; their $\chi^2/\mathrm{DoF}$ ranges from $0.645$ to $2.033$.
-\item The $c$ slope is about $2\sigma$ from zero; the $d$ slope is within $1.5\sigma$.
-\item The linear trend fits already have $\chi^2/\mathrm{DoF}<1$. Keep $c,d$ constant because further staple dependence would be poorly constrained.
-\end{itemize}
-\end{frame}
-
-% Fitting methodology 22/32
-\begin{frame}{Candidate selection: the negative-$x$ region}
-\[
-\tilde f_1^{(0)}(x)=2\left[\tAmp_{2B}^{[x]\text{Re}}(x)-\tAmp_{2B}^{[x]\text{Im}}(x)\right].
-\]
-\begin{itemize}
-\item In the signed-$x$ convention, negative momentum fractions encode antiquarks: $\bar q(x)=-f_1(-x)$ for positive antiquark fraction $x$.
-\item This work uses suppression of $\tilde f_1^{(0)}$ for $x\lesssim-0.2$ at larger momentum as a physical selection check.
-\item This is a check on the combination of real and imaginary unpolarized amplitudes, not on either fit alone.
-\end{itemize}
-\[
-\tilde f_1^{(0)}(x\lesssim-0.2)\longrightarrow0.
-\]
-\keymsg{The chosen $c_2(\eta)$ combines favorable fit criteria with the required behavior of the transformed distribution.}
-\end{frame}
-
-% Fitting methodology 23/32
-\begin{frame}{Candidate selection: recover the Mellin-moment result}
-\small
-\begin{align*}
-\int dx\,\tilde f_1^{(0)}&=2\int dx\,[\tAmp_{2B}^{[x]\text{Re}}-\tAmp_{2B}^{[x]\text{Im}}],\\
-\int dx\,\tilde f_{1T}^{\perp(1)}&=-2\int dx\,\tAmp_{12B}^{[x]\text{Re}}.
-\end{align*}
-\[
-\boxed{\langle k_y\rangle_{TU}^{\text{Mellin}}
-=m_N\frac{\int dx\,\tilde f_{1T}^{\perp(1)}}{\int dx\,\tilde f_1^{(0)}}}
-\]
-\begin{itemize}
-\item Compare with the earlier $b\cdot P=0$ generalized Sivers shift, where the amplitude ratio directly gives the integrated observable.
-\item This work tabulates integrations over $(-\infty,\infty)$, $[-1,1]$, $[-1,0]$, and $[0,1]$ to check support and contributions.
-\item This tests all three fitted amplitudes. The observable is the ratio of integrated distributions, not the integral of the $x$-dependent ratio.
-\end{itemize}
-\end{frame}
-
-% Fitting methodology 24/32
-\begin{frame}{Selected models for the three amplitudes}
-\begin{align*}
-\tAmp_{2B}^{\text{Re}}&=\frac{a\,e^{-f\eta}}{\left[1+\left(d+c\left(1-\frac{k_1}{\eta}-\frac{k_2}{\eta^2}\right)\right)b_L^2+db_T^2\right]^j},\\[2mm]
-\tAmp_{12B}^{\text{Re}}&=\frac{-a'e^{-f\eta}}{[1+(c'+d')b_L^2+d'b_T^2]^{j'}},\\[2mm]
-\tAmp_{2B}^{\text{Im}}&=\frac{a''b_Le^{-f\eta}}{[1+(c''+d'')b_L^2+d''b_T^2]^{j''}}.
-\end{align*}
-\begin{itemize}
-\item The real amplitudes are even in $b_L$; the imaginary amplitude is odd.
-\item Share $f$ across the three models, while fitting their spatial parameters separately.
-\end{itemize}
-\[
-\langle \vect{k}_y \rangle_{TU} (x,b^2)= -\mN \frac{\int d(b\cdot P) \cos\!\left(x(b\cdot P)\right)\tAmp_{12B}^{\text{Re}}(\cdots)}{\int d(b\cdot P)\left[\cos\!\left(x(b\cdot P)\right)\tAmp_{2B}^{\text{Re}}(\cdots)-\sin\!\left(x(b\cdot P)\right)\tAmp_{2B}^{\text{Im}}(\cdots)\right]}\ .
-\]
-\end{frame}
-
-% Fitting methodology 28/32
-\begin{frame}{Simultaneous fit with common $f$ at $P_L=-1$}
-  \centering
-  \renewcommand{\arraystretch}{1.5}
-  \small
-  \begin{tabular}{|l|c|>{\raggedright\arraybackslash}p{0.36\textwidth}|}
-  \hline
-  Amplitude & Model Expression & Fitted Values \\
-  \hline
-  $\tAmp_{2B}^{\text{Re}}$ & $\displaystyle\frac{a e^{-f \eta}}{\left[1 + \left(d + c\left(1 - \frac{k_1}{\eta} - \frac{k_2}{\eta^2}\right)\right) b_L^2 + d b_T^2\right]^j}$ & $a=3.863(11)$, $c=0.336(40)$, $d=0.1630(74)$, $k_1=12.288(23)$, $k_2=-36.1965(45)$, $j=1.627(25)$, $f=0.4702(46)$ \\[3mm]
-  \hline
-  $\tAmp_{2B}^{\text{Im}}$ & $\displaystyle\frac{a b_L e^{-f \eta}}{\left[1 + (c + d) b_L^2 + d b_T^2\right]^j}$ & $a=0.267(13)$, $c=0.2253(69)$, $d=0.2205(66)$, $j=1.108(21)$, $f=0.4702(46)$ \\[3mm]
-  \hline
-  $\tAmp_{12B}^{\text{Re}}$ & $\displaystyle\frac{-a e^{-f \eta}}{\left[1 + (c + d) b_L^2 + d b_T^2\right]^j}$ & $a=0.658(22)$, $c=0.0773(46)$, $d=0.0747(43)$, $j=2.0054(90)$, $f=0.4702(46)$ \\[3mm]
-  \hline
-  \end{tabular}\\[3mm]
-  {\small $P_L=-1$, $b_{\min}\ge3$, $\eta\in[6,10]$. Global $\chi^2/\text{DoF}=1.85(10)$.}\\[2mm]
-  {\small Fit to all retained points and the three amplitudes at once, using the full Jackknife covariance matrix (\texttt{lsqfit}).}
-\end{frame}
-
-\begin{frame}{Numerical integration of the Fourier transforms at $P_L=-1$}
-  \centering
-  \renewcommand{\arraystretch}{1.8}
-  \resizebox{\linewidth}{!}{\begin{tabular}{|l|c|c|c|c|}
-  \hline
-  Integral & $[-\infty, \infty]$ & $[-1, 1]$ & $[-1, 0]$ & $[0, 1]$ \\
-  \hline
-  $\int dx\, \tAmp^{[x]\text{Re}}_{2B}$ & 0.889(24) & 0.780(29) & 0.390(14) & 0.390(14) \\
-  $\int dx\, (\tAmp^{[x]\text{Im}}_{2B})$ & -1(108)e-17 & 2(282)e-17 & 0.1223(58) & -0.1223(58) \\
-  $\int dx\, \tilde{f}_1^{(0)} = 2\int dx\, (\tAmp^{[x]\text{Re}}_{2B} - \tAmp^{[x]\text{Im}}_{2B})$ & 1.778(47) & 1.560(58) & 0.535(25) & 1.024(36) \\
-  $\int dx\, \tilde{f}_{1T}^{\perp(1)} = -2\int dx\, \tAmp^{[x]\text{Re}}_{12B}$ & 0.469(23) & 0.454(23) & 0.227(12) & 0.227(12) \\
-  $m_N \frac{\int dx\, \tilde{f}_{1T}^{\perp(1)}}{\int dx\, \tilde{f}_1^{(0)}}$ & 0.284(14) & 0.313(18) & 0.456(29) & 0.238(13) \\
-  \hline
-  \end{tabular}}\\[3mm]
-  {\small $P_L=-1$, $|b_T|=3a\approx0.34$ fm.}
-\end{frame}
-
-% Fitting methodology 29/32
-\begin{frame}{Simultaneous fit: results at $P_L=-1$}
-  \centering
-  \includegraphics[width=\linewidth, trim=0 388 0 0, clip]{Combined_Pb_bsq_eta8_PL-1_WithFit_2D.pdf}\\
-  {\scriptsize $\eta|v|/a=8$: data and fit vs $(P\cdot b)\hat L/(2\pi)$, colored by $b^2/a^2$}
-  \begin{columns}[c]
-    \begin{column}{0.48\textwidth}
-      \begin{itemize}
-        \item One fit to all three amplitudes with the full Jackknife covariance: \ $\chi^2=\sum_{ij}(\bar y-F)_i\, C^{-1}_{ij}\,(\bar y-F)_j$.
-        \item Common $e^{-f\eta}$: cancels in the Sivers ratio.
-      \end{itemize}
-    \end{column}
-    \begin{column}{0.5\textwidth}
-      \centering
-      {\scriptsize
-      \begin{tabular}{ccccc}
-        \toprule
-        $P_L$ & $-1$ & $-2$ & $-3$ & $-4$ \\
-        \midrule
-        $\chi^2/\text{DoF}$ & $1.85(10)$ & $1.197(85)$ & $0.712(66)$ & $0.434(51)$ \\
-        \bottomrule
-      \end{tabular}}
-    \end{column}
-  \end{columns}
-\end{frame}
-
-% Fitting methodology 30/32
-\begin{frame}{From $\bvec\tcdot P$ to $x=k^+/P^+$ at $P_L=-1$}
-  \centering
-  \includegraphics[height=0.68\textheight]{FT_xdep_A2B_A12B_bmin3_eta610_b2-9_PL-1.pdf}
-  \[ \tilde f_1^{(0)} = 2\big[\tAmp^{[x]\text{Re}}_{2B}-\tAmp^{[x]\text{Im}}_{2B}\big], \qquad \tilde f_{1T}^{\perp(1)} = -2\tAmp^{[x]\text{Re}}_{12B} \qquad (b^2=9a^2,\ \text{Jackknife bands}) \]
-\end{frame}
-
-\begin{frame}{The quantities of the $b^2=9a^2$ slice as functions of $x$ and $b^2/a^2$ at $P_L=-1$}
-  \centering
-  \includegraphics[height=0.7\textheight]{FT_xdep_3D_A2B_A12B_bmin3_eta610_PL-1.pdf}\\
-  {\scriptsize The previous slide's quantities as functions of $x$ and $b^2/a^2\in[9,68]$ for $P_L=-1$.}
-\end{frame}

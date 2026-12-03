@@ -125,12 +125,12 @@ Nesting limits & No $\exp$ or $\operatorname{decay}$ nested inside $\exp$ or $\o
 \item Invalid candidate evaluations are penalized or rejected.
 \end{itemize}
 \begin{block}{What this check establishes}
-A finite set of large-separation evaluations discourages growth. It does not prove convergence of the Fourier integral over the entire real line.
+It rejects only gross growth; it does not test decay in $P\cdot b$ at fixed $b^2$, and does not prove convergence of the Fourier integral. (Uncorrelated fits.)
 \end{block}
 \end{frame}
 
 % Fitting methodology 8/32
-\begin{frame}{PySR Pareto front for $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$}
+\begin{frame}{Selected PySR models for $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$ (uncorrelated fits)}
 \scriptsize\centering
 \renewcommand{\arraystretch}{1.1}
 \begin{tabular}{rrl}
@@ -151,7 +151,7 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
 \end{tabular}
 \small
 \begin{itemize}
-\item The search first isolates the staple decay $e^{-f\eta}$, then adds Lorentzian denominators; no Gaussian profile appears on the front.
+\item The search first isolates the staple decay $e^{-f\eta}$, Lorentzian denominators appear from $C=5$ (not listed); no Gaussian profile appears on the front.
 \item At $C=13$ an exponential in $\eta$ overtakes the power law in $\eta$. $C=13,15$ balance accuracy and simplicity.
 \item From $C=19$ the search adds extra terms in $b_L$ alone (loss below 1 for $C\ge21$).
 \end{itemize}
@@ -172,7 +172,7 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
     \pysrpanel[0.47]{bench_eta7}
   \end{tabular}}\\[1mm]
   \includegraphics[width=0.9\textwidth]{figures/paper/pysr/bench_legend.pdf}\\[1mm]
-  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The exponential-$\eta$ models ($C=13,15,17$) describe the data better than the power-law-$\eta$ model ($C=11$).
+  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The $C=13$--$17$ models describe the data better than $C=11$.
 \end{frame}
 
 \begin{frame}{PySR benchmark fits at $P_L=-2$: $\eta=8,10$}
@@ -183,7 +183,7 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
     \pysrpanel[0.47]{bench_eta10}
   \end{tabular}}\\[1mm]
   \includegraphics[width=0.9\textwidth]{figures/paper/pysr/bench_legend.pdf}\\[1mm]
-  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The exponential-$\eta$ models ($C=13,15,17$) describe the data better than the power-law-$\eta$ model ($C=11$).
+  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The $C=13$--$17$ models describe the data better than $C=11$.
 \end{frame}
 
 \begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=6,7$}
@@ -193,7 +193,7 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
     \pysrpanel[0.49]{gauss_eta6} &
     \pysrpanel[0.49]{gauss_eta7}
   \end{tabular}}\\[1mm]
-  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. The data curve upward away from the Gaussian.
+  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. Uncorrelated fits: the data prefer a heavier-than-Gaussian tail.
 \end{frame}
 
 \begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=8,10$}
@@ -203,13 +203,14 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
     \pysrpanel[0.49]{gauss_eta8} &
     \pysrpanel[0.49]{gauss_eta10}
   \end{tabular}}\\[1mm]
-  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. The data curve upward away from the Gaussian.
+  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. Uncorrelated fits: the data prefer a heavier-than-Gaussian tail.
 \end{frame}
 
 \begin{frame}{Limitation of the PySR models}
 \begin{itemize}
 \item From $C=7$ to $C=17$, every model depends on $b_L$ and $b_T$ only through nearly equal scales (at $C=13,15$ they differ by at most 4\%).
 \item So these expressions are almost independent of $P\cdot b$ at fixed $b^2$, and cannot describe the $P\cdot b$ dependence that the Fourier transform to $x$ requires.
+\item Continued at fixed $b^2$, the $C=13$--$19$ models are singular at large $|b_L|$ (about $14a$ for $C=13$ at $b^2=9a^2$, beyond the data): not integrable, and not used for the transform.
 \end{itemize}
 \keymsg{PySR guides the $b^2$ and $\eta$ dependence; the $P\cdot b$ dependence is determined by explicit fits.}
 \end{frame}

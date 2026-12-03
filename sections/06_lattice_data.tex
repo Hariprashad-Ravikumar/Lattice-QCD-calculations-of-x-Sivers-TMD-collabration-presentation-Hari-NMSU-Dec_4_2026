@@ -87,7 +87,7 @@
 \begin{frame}{Staple link paths at $P_L=-1$}
   \quick
   \begin{columns}[c]
-    \begin{column}{0.36\textwidth}
+    \begin{column}{0.27\textwidth}
       \centering
       \includegraphics[width=\linewidth]{v1_v2_withPath_forP-1_plot.pdf}\\
       {\scriptsize Integer lattice sites bounding $\eta\vect v/a$}
@@ -95,9 +95,9 @@
         \item For each $\eta$ we compute the correlator at several bounding sites around the target.
       \end{itemize}
     \end{column}
-    \begin{column}{0.62\textwidth}
+    \begin{column}{0.72\textwidth}
       \centering
-      \includegraphics[width=\linewidth]{eta_gauge_links_forP-1_table.pdf}\\
+      \adjustbox{max width=\linewidth, max totalheight=0.76\textheight}{\input{tables/staple_paths_P1}}\\[1mm]
       {\scriptsize Gauge-link step sequences used for interpolation ($\zetahat=0.090772$)}
     \end{column}
   \end{columns}
@@ -183,12 +183,15 @@
 \begin{frame}{Gauge-link paths for $\vect b$}
   \quick
   \centering
-  \begin{tabular}{ccc}
-    \includegraphics[height=0.5\textheight]{b_gauge_links_for_table1.pdf} &
-    \includegraphics[height=0.78\textheight]{b_gauge_links_for_table2.pdf} &
-    \includegraphics[height=0.78\textheight]{b_gauge_links_for_table3.pdf} \\
-    {\scriptsize transverse, $b_1=0$} & {\scriptsize $+b_1$} & {\scriptsize mirrored $-b_1$}
-  \end{tabular}
+  \adjustbox{max width=\linewidth, max totalheight=0.76\textheight}{\input{tables/b_paths_transverse}}\\[1mm]
+  {\scriptsize Purely transverse separations, $b_1=0$}
+\end{frame}
+
+\begin{frame}{Gauge-link paths for $\vect b$}
+  \quick
+  \centering
+  \adjustbox{max width=\linewidth, max totalheight=0.78\textheight}{\input{tables/b_paths_offaxis}}\\[0.5mm]
+  {\scriptsize Off-axis separations, $b_1\neq0$: each $+b_1$ path beside its mirrored $-b_1$ path}
 \end{frame}
 
 % Slide 30

@@ -255,28 +255,36 @@ This is a statement about the $b^2$ dependence in the measured window. The $P\cd
 \end{frame}
 
 % ===== P_L=-2 fit story (paper Tables V-XI, XXI; Figs. 9-12, 30) =====
-\begin{frame}{Gaussian ans\"atze with $\eta$-dependent widths ($P_L=-2$)}
-\small\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\exp\big[-c(\eta)\,(b_LP_L)^2-d(\eta)\,b^2\big]\]
-\small\centering\renewcommand{\arraystretch}{1.25}
-\begin{tabular}{llcc}
+\begin{frame}{Gaussian ans\"atze with $\eta$-dependent widths: all 16 combinations ($P_L=-2$)}
+\scriptsize\centering
+$\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\exp\big[-c(\eta)\,(b_LP_L)^2-d(\eta)\,b^2\big]$\\[1mm]
+\renewcommand{\arraystretch}{0.92}
+\begin{tabular}{llccc}
 \toprule
-$c(\eta)$ & $d(\eta)$ & $c$ & $\chi^2/\mathrm{dof}$ \\
+$c(\eta)$ & $d(\eta)$ & $c$ & $d$ & $\chi^2/\mathrm{dof}$ \\
 \midrule
-$c$ & $d$ & $-0.0017(7)$ & $1.91(19)$ \\
-$c$ & $d(1-k_{d1}/\eta)$ & $-0.0012(7)$ & $1.57(17)$ \\
-$c$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt\eta)$ & $-0.0011(7)$ & $1.56(17)$ \\
-$c(1-k_{c1}/\eta)$ & $d$ & $0.017(3)$ & $1.74(18)$ \\
-$c(1-k_{c1}/\eta)$ & $d(1-k_{d1}/\eta)$ & $0.002(4)$ & $1.58(17)$ \\
-$c(1+k_{c1}/\eta-k_{c2}/\sqrt\eta)$ & $d(1-k_{d1}/\eta)$ & $0.088(40)$ & $1.57(17)$ \\
+$c$ & $d$ & $-0.00169(68)$ & $0.0860(32)$ & $1.91(19)$ \\
+$c$ & $d(1-k_{d1}/\eta)$ & $-0.00116(66)$ & $0.173(11)$ & $1.57(17)$ \\
+$c$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $-0.00111(66)$ & $0.39(11)$ & $1.56(17)$ \\
+$c$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $-0.00111(66)$ & $0.231(37)$ & $1.57(17)$ \\
+\midrule
+$c(1-k_{c1}/\eta)$ & $d$ & $0.0170(33)$ & $0.0840(31)$ & $1.74(18)$ \\
+$c(1-k_{c1}/\eta)$ & $d(1-k_{d1}/\eta)$ & $0.0015(42)$ & $0.166(15)$ & $1.58(17)$ \\
+$c(1-k_{c1}/\eta)$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $-0.0004(45)$ & $0.39(12)$ & $1.57(17)$ \\
+$c(1-k_{c1}/\eta)$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $-0.0001(32)$ & $0.226(40)$ & $1.58(17)$ \\
+\midrule
+$c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d$ & $0.044(42)$ & $0.0839(31)$ & $1.75(18)$ \\
+$c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d(1-k_{d1}/\eta)$ & $0.088(40)$ & $0.173(16)$ & $1.57(17)$ \\
+$c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $0.072(60)$ & $0.23(18)$ & $1.57(17)$ \\
+$c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $0.093(59)$ & $0.167(56)$ & $1.57(17)$ \\
+\midrule
+$c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d$ & $0.023(13)$ & $0.0839(31)$ & $1.75(18)$ \\
+$c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d(1-k_{d1}/\eta)$ & $0.023(12)$ & $0.172(16)$ & $1.57(17)$ \\
+$c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $0.016(19)$ & $0.27(18)$ & $1.58(17)$ \\
+$c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $0.022(18)$ & $0.177(57)$ & $1.58(17)$ \\
 \bottomrule
-\end{tabular}
-
-\small
-\begin{itemize}
-\item The Fourier transform to $x$ needs $c>0$; with constant $c$ it is negative.
-\item The Gaussian family reaches $\chi^2/\mathrm{dof}=1.56$ at best, against $1.10$--$1.24$ for power-law forms.
-\item Fits to $\tAmp_{2B}^{\text{Re}}$ alone, correlated $\chi^2$.
-\end{itemize}
+\end{tabular}\\[1mm]
+\footnotesize The transform to $x$ needs $c>0$. Best Gaussian: $\chi^2/\mathrm{dof}=1.56$, against $1.10$--$1.24$ for power-law forms.\\ Fits to $\tAmp_{2B}^{\text{Re}}$ alone, correlated $\chi^2$.
 \end{frame}
 
 \begin{frame}{Separable profiles for $\tAmp_{2B}^{\text{Re}}$: constant $c$ ($P_L=-2$)}

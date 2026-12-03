@@ -3,18 +3,40 @@
 
 % Fitting methodology 1/32
 \begin{frame}{Fitting three amplitudes on the spatial grid}
+\begin{columns}[T]
+\begin{column}{0.50\textwidth}
 \begin{itemize}
 \item Fit $\tAmp_{2B}^{\text{Re}}$, $\tAmp_{2B}^{\text{Im}}$, and $\tAmp_{12B}^{\text{Re}}$; the imaginary Sivers amplitude is consistent with zero and excluded.
 \item Begin with $\tAmp_{2B}^{\text{Re}}$: its smaller uncertainties constrain the functional form most strongly.
 \item Work on the measured $(b_L,b_T,\eta)$ grid at each fixed momentum, then map the fitted functions to invariant variables.
 \end{itemize}
-\[
- b_L=\frac{P\cdot b}{-P_L},\qquad b^2=b_L^2+b_T^2,\qquad
- b_T^2=b^2-\frac{(P\cdot b)^2}{P_L^2}.
-\]
-\begin{block}{Requirements on the model}
-Correct even/odd parity, a controlled large-separation tail, and a stable large-$\eta$ limit for the Sivers ratio.
-\end{block}
+\begin{align*}
+ b_L&=\frac{P\cdot b}{-P_L},\\
+ b^2&=b_L^2+b_T^2,\\
+ b_T^2&=b^2-\frac{(P\cdot b)^2}{P_L^2}.
+\end{align*}
+\end{column}
+\begin{column}{0.46\textwidth}
+\begin{itemize}
+\item Goal: extrapolate to $\eta\to\infty$ and $\zetahat\to\infty$.
+  \begin{center}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{cc}
+    \toprule
+    $P_L$ & $\zetahat$ \\
+    \midrule
+    \color{gray}$-1^{*}$ & \color{gray}$0.090772$ \\
+    $\mathbf{-2}$ & $\mathbf{0.294367}$ \\
+    $-3$ & $0.539684$ \\
+    $-4$ & $0.785756$ \\
+    \bottomrule
+  \end{tabular}\\[1mm]
+  {\scriptsize\color{gray}$^{*}$Not used in the extrapolation.}
+  \end{center}
+  We start fitting at $P_L=-2$, propagate the model to higher momenta ($P_L=-3,-4$), then extrapolate to $\zetahat\to\infty$.
+\end{itemize}
+\end{column}
+\end{columns}
 \end{frame}
 
 % Fitting methodology 2/32

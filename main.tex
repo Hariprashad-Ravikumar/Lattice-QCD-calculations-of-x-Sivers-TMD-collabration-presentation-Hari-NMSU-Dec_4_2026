@@ -1,0 +1,241 @@
+\documentclass[aspectratio=169, 9pt]{beamer}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{braket}
+%
+\usepackage{amsmath}
+%%%%%%%%%%%%%%%%%%%
+\newcommand{\Eins}{\mathds{1}}
+
+\usepackage[normalem]{ulem}
+\usepackage{tikz}
+
+\def\clap#1{\hbox to 0pt{\hss#1\hss}}
+\def\mathllap{\mathpalette\mathllapinternal}
+\def\mathrlap{\mathpalette\mathrlapinternal}
+\def\mathclap{\mathpalette\mathclapinternal}
+\def\mathllapinternal#1#2{%
+\llap{$\mathsurround=0pt#1{#2}$}}
+\def\mathrlapinternal#1#2{%
+\rlap{$\mathsurround=0pt#1{#2}$}}
+\def\mathclapinternal#1#2{%
+\clap{$\mathsurround=0pt#1{#2}$}}
+
+
+\newcommand{\bc}{\begin{center}}
+\newcommand{\ec}{\end{center}}
+\def\t0{t\text{$=$}0}
+\def\ix0{\xi\text{$=$}0}
+%\def\wg{\stackrel{\text{\scriptsize{worm}}}{\text{\scriptsize{gear}}}}
+\def\wg{{g_{1T}}}
+
+\newcommand{\bea}{\vspace{-0mm}\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand{\Dlr}{{D^{\hspace{-0.8em}%
+      \raisebox{0.8ex}{$\scriptstyle\leftrightarrow$}}}{}}
+\newcommand{\Dl}{{D^{\hspace{-0.8em}%
+      \raisebox{0.8ex}{$\scriptstyle\leftarrow$}}}{}}
+\newcommand{\Dr}{{D^{\hspace{-0.8em}%
+      \raisebox{0.8ex}{$\scriptstyle\rightarrow$}}}{}}
+%
+\newcommand{\gev}{\operatorname{GeV}}
+\newcommand{\mev}{\operatorname{MeV}}
+\newcommand{\fm}{\operatorname{fm}}
+\usepackage{graphicx}
+\newcommand{\ms}{\mskip 1.5mu}
+
+\newcommand{\toolkit}[1]{{\tt #1}}
+
+% editing markup, old version:
+%\newcommand{\todo}[1]{$\langle$\textbf{TODO:} \emph{#1}$\rangle$}
+%\newcommand{\muline}[1]{\uline{#1}}
+%\newcommand{\mxout}[1]{\xout{#1}}
+%\newcommand{\bnew}{$\langle$\textbf{new:}$\rangle$}
+%\newcommand{\enew}{$\langle$\textbf{endnew}$\rangle$}
+%\newcommand{\red}[1]{\textcolor{red}{[ #1 ]}}
+
+% editing markup:
+\newcommand{\TD}[1]{$\langle$\textbf{TODO:} \emph{#1}$\rangle$}
+\newcommand{\todo}[1]{$\langle$\textbf{TODO:} \emph{#1}$\rangle$}
+\newcommand{\muline}[1]{{\color{red!50!black}{#1}}}
+\newcommand{\mxout}[1]{{\color{black!20!white}{#1}}}
+\newcommand{\bnew}{$\langle$\textbf{new:}$\rangle$}
+\newcommand{\enew}{$\langle$\textbf{endnew}$\rangle$}
+\newcommand{\editnote}[1]{\marginpar{{\color{green!50!black}{#1}}}}
+
+
+% editing markup deactivated:
+%\newcommand{\todo}[1]{}
+%\newcommand{\muline}[1]{#1}
+%\newcommand{\mxout}[1]{}
+%\newcommand{\bnew}{}
+%\newcommand{\enew}{}
+
+\newcommand{\units}[1]{\ensuremath{\,\mathrm{#1}}}
+\newcommand{\braKet}[3]{#3\langle#1#3|#2#3\rangle}
+\newcommand{\Tr}{\mathrm{tr}}
+\newcommand{\BTr}{\mathrm{Tr}}
+\newcommand{\elll}{{\color{red}l}}
+\newcommand{\latcfn}{\ensuremath{C}}
+\usepackage{graphicx}
+\newcommand{\tpm}{\ensuremath{{\,\pm\,}}}
+
+\newcommand{\prp}{\perp}
+\newcommand{\transp}{\mathsf{T}}
+\newcommand{\GammaOp}{\Gamma}
+\newcommand{\GammaDist}{\ensuremath{\Gamma^\text{d}}}
+\newcommand{\GammaTwo}{\ensuremath{\Gamma^\text{2pt}}}
+\newcommand{\GammaThr}{\ensuremath{\Gamma^\text{3pt}}}
+\newcommand{\GammaDiq}{\ensuremath{\Gamma^\text{diq}}}
+\newcommand{\lat}{{\text{lat}}}
+\newcommand{\ren}{{\text{ren}}}
+\newcommand{\unren}{{\text{unren}}}
+\newcommand{\norm}{{\text{norm}}}
+\newcommand{\tcdot}{{\cdot}}
+\newcommand{\ldotP}{{\elll\!\cdot\!P}}
+
+\newcommand{\myRe}{\ensuremath{\mathrm{Re}}}
+\newcommand{\myIm}{\ensuremath{\mathrm{Im}}}
+
+\newcommand{\dlangle}{{\rlap{\big\langle}\hskip 0.1em\big\langle}}
+\newcommand{\drangle}{{\rlap{\big\rangle}\hskip 0.1em\big\rangle}}
+
+\newcommand{\Wline}[1]{\ensuremath{{\mathcal{U}}[#1]}}
+\newcommand{\WlineC}[1]{\ensuremath{{\mathcal{U}}{[#1]}}}
+\newcommand{\WlineClat}[1]{\ensuremath{{\mathcal{U}}^\text{lat}{[#1]}}}
+\newcommand{\WlineI}[2]{\ensuremath{{\mathcal{U}}#1{[#2]}}}
+\newcommand{\Wlineren}[1]{\ensuremath{{\mathcal{U}}^\text{ren}[#1]}}
+
+\newcommand{\mean}[1]{\ensuremath{\left\langle{#1}\right\rangle}}
+\newcommand{\vect}[1]{\ensuremath{\boldsymbol{#1}}}
+\newcommand{\vprp}[1]{\vect{#1}_{\mathrm T}}
+
+\newcommand{\mmin}{{\text{min}}}
+
+\newcommand{\quark}{q}
+\newcommand{\nucl}[1]{{#1}}
+\newcommand{\Quark}{Q}
+\newcommand{\Afield}{A}
+
+\newcommand{\MDM}{\mathcal{M}}
+\newcommand{\tMDM}{\tilde{\mathcal{M}}}
+\newcommand{\tAmp}{\widetilde{A}}
+\newcommand{\tBmp}{\widetilde{B}}
+\newcommand{\TFM}{{\hat{\mathbb{T}}}}
+\newcommand{\renZ}{Z}
+
+%\newcommand{\len}{\mathcal{L}}
+\newcommand{\len}{\ell}
+
+\newcommand{\nplus}{\ensuremath{\bar n}}
+\newcommand{\nminus}{\ensuremath{n}}
+
+
+\newcommand{\TMD}{TMD\xspace}
+\newcommand{\TMDs}{TMDs\xspace}
+
+\newcommand{\sW}{\ensuremath{\text{sW}}}
+
+\newcommand{\toddmark}[1]{\ensuremath{\Bigg[#1\Bigg]_{\text{\tiny{odd}}}}}
+\newcommand{\Eu}[1]{#1}
+
+\newcommand{\fourint}{\ensuremath{\int_\mathcal{F}}}
+\newcommand{\xfourint}{\ensuremath{\int_\mathcal{M}}}
+
+
+\newcommand{\conherm}{\ensuremath{(\dagger)}}
+\newcommand{\conpar}{\ensuremath{(\mathrm{P})}}
+\newcommand{\contime}{\ensuremath{(\mathrm{T})}}
+\newcommand{\myeps}{\ensuremath{\epsilon}}
+
+\newcommand{\xmom}[1]{{\ensuremath{[#1]}}}
+\newcommand{\ktmom}[1]{{\ensuremath{(#1)}}}
+\newcommand{\xktmom}[2]{{\xmom{#1}\ktmom{#2}}}
+
+\newcommand{\bvec}{b}
+\newcommand{\softf}{\mathcal{S}}
+\newcommand{\mN}{m_N}
+\newcommand{\nf}{n_f}
+
+
+\newcommand{\sgn}{\mathrm{sgn}}
+\newcommand{\nbdash}{\protect\nobreakdash-\hspace{0pt}}
+
+\newcounter{fnnumber}
+\newcounter{fnnumberamp}
+\newcommand{\MSbar}{\overline{\text{MS}}}
+
+\newcommand{\kei}{k}
+
+\newcommand{\unsub}{\text{unsubtr.}}
+\newcommand{\zetahat}{{\hat \zeta}}
+
+%%%%%%%%%%%%%%%%%%%
+% Choose how your presentation looks.
+%
+% For more themes, color themes and font themes, see:
+% http://deic.uab.es/~iblanes/beamer_gallery/index_by_theme.html
+%
+\mode<presentation>
+{
+  \usetheme{Boadilla}      % or try Darmstadt, Madrid, Warsaw, ...
+  \usecolortheme{default} % or try albatross, beaver, crane, ...
+  \usefonttheme{serif}  % or try serif, structurebold, ...
+  \setbeamertemplate{navigation symbols}{}
+  \setbeamertemplate{caption}[numbered]
+} 
+
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+%%%%%%%%%%%%%%%%%%%
+% Defense additions
+\usepackage{appendixnumberbeamer}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathmorphing,shapes.geometric}
+\graphicspath{{figures/thesis/}{figures/template/}}
+\newcommand{\keymsg}[1]{\begin{block}{}\centering #1\end{block}}
+\newcommand{\figsrc}[1]{\par\vspace{-1mm}{\tiny\color{gray}#1}}
+\definecolor{okgreen}{RGB}{0,128,60}
+\definecolor{badred}{RGB}{190,30,30}
+% small grey tag for slides meant to be shown quickly
+\newcommand{\quick}{\begin{tikzpicture}[remember picture,overlay]\node[anchor=north east, font=\tiny, text=gray, inner sep=2pt] at ([xshift=-1mm,yshift=-1mm]current page.north east) {quick};\end{tikzpicture}}
+
+\title[\texorpdfstring{$x$}{x}-dependence of the Sivers shift from lattice QCD]{\textbf{Dependence of the Sivers TMD Shift on\\ Quark Longitudinal Momentum Fraction \texorpdfstring{$x$}{x}\\ from Lattice QCD}}
+\subtitle{~\\ PhD Dissertation Defense}
+% Committee as listed in the thesis approval page (approval.tex)
+\author[Hariprashad Ravikumar]
+{\texorpdfstring{\textbf{Hariprashad Ravikumar}\inst{$\dagger$}\\~\\
+ Doctoral Advisor (Chair): \textbf{Dr. Michael Engelhardt}\inst{$\dagger$}\\[1mm]
+ Doctoral Committee: \textbf{Dr. Matthew Sievert}\inst{$\dagger$}, \textbf{Dr. Ludi Miao}\inst{$\dagger$}, \textbf{Dr. Tuan Le}\inst{$\dagger$}}{Hariprashad Ravikumar}}
+\institute[NMSU]{\inst{$\dagger$}Department of Physics, New Mexico State University, USA}
+\date[]{October 23, 2026} % TODO(Hari): set the exact defense date
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+  \vspace{-4mm}
+  \begin{center}
+    \includegraphics[scale=0.17]{NMSU_BBStF-Left.eps}
+  \end{center}
+\end{frame}
+
+\input{sections/01_opening}
+\input{sections/02_motivation}
+\input{sections/03_qcd}
+\input{sections/04_lattice}
+\input{sections/05_tmd_correlator}
+\input{sections/06_lattice_data}
+\input{sections/07_fitting}
+\input{sections/08_extrapolation}
+\input{sections/09_close}
+
+\appendix
+\input{sections/10_backup}
+
+\end{document}

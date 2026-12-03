@@ -1,0 +1,76 @@
+% ===================== I. Motivation =====================
+\section{Motivation}
+
+
+% Slide 5
+\begin{frame}{Introduction: TMDs}
+  The \textbf{intrinsic motion of quarks and gluons} inside the proton or neutron, specifically \textbf{with respect to the transverse momentum}, can be described in terms of Transverse Momentum Dependent Parton Distribution Functions (TMDs).
+  \begin{figure}
+    \centering
+    \begin{subfigure}[b]{0.35\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{DY_process_TMD.png}
+      \caption{The Drell--Yan process.}
+    \end{subfigure}
+    \begin{subfigure}[b]{0.35\textwidth}
+      \centering
+      \includegraphics[width=\textwidth]{SIDIS_process_TMD.png}
+      \caption{The SIDIS process.}
+    \end{subfigure}
+    \caption{Two examples of processes sensitive to TMD PDFs. We draw the leading contributions, in which a single electroweak gauge boson (wiggled lines) is exchanged.}
+  \end{figure}
+\end{frame}
+
+% Slide 6
+\begin{frame}{Introduction: TMDs}
+  In the SIDIS cross section
+  \begin{align}
+    \frac{d\sigma}{d^3P_h\, d^3P_{l'}}\propto L_{\mu\nu}W^{\mu\nu}
+  \end{align}
+  \begin{align}
+    \Longrightarrow~~W^{\mu\nu}(P,q,P_h)=&\int \frac{d^4l}{(2\pi)^4}e^{iq\cdot l}\sum_{X}\bra{N(P,S)}J^{\mu}(-b)\ket{Xh(P_h,S_h)}\bra{Xh(P_h,S_h)}J^{\nu}(0)\ket{N(P,S)}\nonumber
+  \end{align}
+  \centering
+  \includegraphics[scale=0.2]{SIDIS_hadron_tensor_tree.png}
+  \figsrc{Simplified factorized tree-level diagram of the hadron tensor in SIDIS. arXiv:0907.2381}
+\end{frame}
+
+% Slide 4
+\begin{frame}{Sivers effect}
+  \begin{columns}[c]
+    \begin{column}{0.48\textwidth}
+      \begin{itemize}
+        \item Large left--right asymmetries off transversely polarized protons (E704, 1991).
+        \item Sivers (1990): the quark $\vprp{k}$ distribution is \textbf{shifted perpendicular to the spin}.
+      \end{itemize}
+      \vspace{-1mm}
+      \[ f_{q/N^\uparrow}(x,\vprp{k}) = f_1^q(x,\vprp{k}^2) - \frac{\epsilon_{ij}\,k_{T,i}\,S_{T,j}}{\mN}\, f_{1T}^{\perp q}(x,\vprp{k}^2) \]
+    \end{column}
+    \begin{column}{0.50\textwidth}
+      \centering
+      \begin{tikzpicture}[scale=0.62, every node/.style={scale=0.85}]
+        \begin{scope}[shift={(-3.2,0)}]
+          \shade[ball color=gray!25] (0,0) circle (1.3);
+          \draw[very thick, -latex] (0,-0.9) -- (0,1.1) node[above] {$\vprp{S}$};
+          \draw (1.9,0) circle (0.18); \fill (1.9,0) circle (0.05);
+          \node[right] at (2.1,0) {$\vect{P}$};
+          \node at (0,-1.85) {\small polarized nucleon};
+        \end{scope}
+        \begin{scope}[shift={(3.0,0)}]
+          \draw[-latex] (-2.0,0) -- (2.2,0) node[right] {$k_x$};
+          \draw[-latex] (0,-2.0) -- (0,2.2) node[above] {$k_y$};
+          \draw[dashed, gray] (0,0) circle (1.2);
+          \draw[thick] (0.45,0) circle (1.2);
+          \fill (0.45,0) circle (1.5pt);
+          \draw[-latex, thick] (0.05,-1.55) -- (0.5,-1.55);
+          \node[below] at (0.9,-1.6) {\small $\langle k_x\rangle > 0$};
+          \node at (0,-2.65) {\small quark density in the $\vprp{k}$ plane};
+        \end{scope}
+      \end{tikzpicture}
+      \\[1mm]
+      {\scriptsize $\vect{P}$ out of the page, $\vprp{S}\parallel\hat y$: the shift is along $\hat x$ (shown: $f_{1T}^\perp<0$).\\
+      In the Sivers-shift definition $\vprp{S}\parallel\hat x$ and we measure $\langle k_y\rangle$.}
+    \end{column}
+  \end{columns}
+\end{frame}
+

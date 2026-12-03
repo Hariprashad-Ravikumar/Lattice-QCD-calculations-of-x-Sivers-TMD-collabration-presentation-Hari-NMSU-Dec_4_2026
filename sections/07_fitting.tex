@@ -57,22 +57,14 @@
 \end{frame}
 
 % Fitting methodology 3/32
-\begin{frame}{Gaussian fits: evidence from both real amplitudes}
-\begin{columns}[c]
-\begin{column}{0.49\textwidth}\centering
-\includegraphics[width=\linewidth]{Gaussian_A2B_Re_P1_FailedFit.pdf}
-$\tAmp_{2B}^{\text{Re}}$: $\alpha-\beta=-0.0427(27)$\\[1mm]
-$\chi^2/\mathrm{DoF}\approx235$
-\end{column}
-\begin{column}{0.49\textwidth}\centering
-\includegraphics[width=\linewidth]{Gaussian_A12B_Re_P1_FailedFit.pdf}
-$\tAmp_{12B}^{\text{Re}}$: $\alpha-\beta=-0.022(25)$\\[1mm]
-$\chi^2/\mathrm{DoF}\approx1.4$
-\end{column}\end{columns}
+\begin{frame}{Gaussian fit to $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$}
+\centering
+\includegraphics[height=0.58\textheight]{figures/paper/gaussian_fail_A2B_corr_PL2.pdf}\\[1mm]
+$\alpha-\beta=-0.4738(50)$, \qquad $\chi^2/\mathrm{DoF}\approx94$
 \medskip
 \begin{itemize}
-\item Initial fits include short-distance points, at $P_L=-1$.
-\item The real unpolarized fit fails strongly. The noisier Sivers fit does not establish a positive, integrable Gaussian width.
+\item Correlated fit (\texttt{lsqfit}) at $P_L=-2$, $\eta|v|/a=8$, including short-distance points.
+\item The Gaussian fit to the real unpolarized amplitude fails strongly.
 \end{itemize}
 \end{frame}
 

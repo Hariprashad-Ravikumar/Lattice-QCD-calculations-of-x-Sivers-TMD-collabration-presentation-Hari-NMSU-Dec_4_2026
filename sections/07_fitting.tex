@@ -99,12 +99,12 @@ First control the staple limit $\eta\to\infty$ at fixed $\hat\zeta$; the later r
 \small
 \begin{tabular}{p{0.28\textwidth}p{0.65\textwidth}}
 \toprule
-Target / inputs & $\tAmp_{2B}^{\text{Re}}$ at $P_L=-1$; $(\eta,b_L,b_T)$, $|\vect b|\ge3a$, $6\le\eta\le10$ \\[1mm]
+Target / inputs & $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$; $(\eta,b_L,b_T)$, $|\vect b|\ge3a$, $6\le\eta\le10$ \\[1mm]
 Binary operators & $+,-,\times,/,\operatorname{pow}(x,y)=x^y$, $\operatorname{lor}(x,y)=(1+x^2+y^2)^{-2}$ \\[1mm]
 Unary operators & $x^2$, $\exp(x)$, $\operatorname{decay}(x)=e^{-x}$ \\[1mm]
-Search size & 30 populations; 100 evolution generations; maximum tree complexity 28 \\[1mm]
+Search size & 30 populations; 100 iterations; maximum tree complexity 28 \\[1mm]
 Operator limits & \texttt{pow}: $(-1,1)$; \texttt{lor}: $(10,10)$; \texttt{decay}: 10 \\[1mm]
-Nesting limits & No $\exp\circ\exp$, $\operatorname{decay}\circ\operatorname{decay}$, or $\exp\circ\operatorname{decay}$ \\
+Nesting limits & No $\exp$ or $\operatorname{decay}$ nested inside $\exp$ or $\operatorname{decay}$ \\
 \bottomrule
 \end{tabular}
 \medskip
@@ -118,7 +118,7 @@ Nesting limits & No $\exp\circ\exp$, $\operatorname{decay}\circ\operatorname{dec
 \begin{frame}{PySR for $\tAmp_{2B}^{\text{Re}}$: weighted loss and large-separation checks}
 \small
 \begin{align*}
-    \mathcal{L}_{\text{custom}} &= \frac{\chi^2}{\text{dof}} + \epsilon \sum_{b_T \in \{b_{T}^{\text{fixed}}\}} \sum_{b_L \in \{b_{L}^{\text{large}}\}} \left| \tAmp_{2B}^{\text{Re, model}}(b_L, b_T) \right|,\qquad \epsilon=0.1
+    \mathcal{L}_{\text{custom}} &= \frac{\chi^2}{\text{dof}} + \epsilon \sum_{\text{5 test points}} \left[ \tAmp_{2B}^{\text{Re, model}}(\eta, b_L, b_T) \right]^2,\qquad \epsilon=0.1
 \end{align*}
 \begin{itemize}
 \item The penalty evaluates each candidate at five test points $(\eta,b_L/a,b_T/a)=(10,50,1),(10,80,1),(10,10,1),(8,20,1),(6,30,2)$: predictions beyond the measured grid, up to $b_L=80a$.
@@ -130,67 +130,113 @@ A finite set of large-separation evaluations discourages growth. It does not pro
 \end{frame}
 
 % Fitting methodology 8/32
-\begin{frame}{PySR Pareto front for $\tAmp_{2B}^{\text{Re}}$: accuracy versus complexity}
-\small\centering
-\renewcommand{\arraystretch}{1.45}
-\begin{tabular}{ccl}
+\begin{frame}{PySR Pareto front for $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$}
+\scriptsize\centering
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{rrl}
 \toprule
-$C$ & Custom loss & Representative expression \\
+$C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
 \midrule
-3 & 171.56 & $(0.4988)^\eta$ \\
-7 & 68.93 & $(11.58-\eta)/(1+b^2)^2$ \\
-11 & 5.16 & $2473.5/[\eta^4(1+b^2)^{1.44}]$ \\
-14 & 3.93 & $39.71\,e^{-0.534\eta}/(1+b^2)^{1.39}$ \\
-16 & 2.03 & $245.5\,e^{-0.468\eta}/(1+b^2)^{1.26}-0.00127$ \\
-17 & 1.99 & Power-law $\eta$ profile with a spatial power law and offset \\
-21 & 1.76 & Further rational/power-law refinements and offsets \\
+1 & 72.06 & $0.00328$ \\
+3 & 48.89 & $(0.4693)^\eta\approx e^{-0.757\eta}$ \\
+4 & 48.03 & $\exp(-\eta^{0.851})$ \\
+7 & 29.71 & $19.64\,/\,[\eta\,(1+b_L^2+b_T^2)^{2}]$ \\
+9 & 5.89 & $(9.475/\eta)^{4.065}\,(1+b_L^2+b_T^2)^{-2}$ \\
+11 & 2.54 & $(7.034/\eta)^{4.123}\,(1+b_L^2+b_T^2)^{-1.56}$ \\
+\rowcolor{blue!10} 13 & 1.61 & $9.715\,(1+b_L^2/6.19+b_T^2/5.73)^{-2}\,e^{-0.570\eta}$ \\
+\rowcolor{blue!10} 15 & 1.38 & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\eta}$ \\
+17 & 1.26 & $4.172\,(1+b_L^2/15.4+b_T^2/14.8)^{-2.64}\,e^{-0.542\eta}-0.000396$ \\
+19 & 1.05 & $4.848\,e^{-0.570\eta}\,[(1+b_L^2/22.0+b_T^2/18.9)^{-3.35}+(6.83+b_L^2)^{-2}]$ \\
 \bottomrule
 \end{tabular}
+\small
 \begin{itemize}
-\item The search first identifies staple decay, then spatial power-law structure.
-\item Beyond $C=16$, loss improves modestly with added complexity.
-\item Constant offsets need separate asymptotic scrutiny; low finite-grid loss does not make them integrable.
+\item The search first isolates the staple decay $e^{-f\eta}$, then adds Lorentzian denominators; no Gaussian profile appears on the front.
+\item At $C=13$ an exponential in $\eta$ overtakes the power law in $\eta$. $C=13,15$ balance accuracy and simplicity.
+\item From $C=19$ the search adds extra terms in $b_L$ alone (loss below 1 for $C\ge21$).
 \end{itemize}
 \end{frame}
 
 % Fitting methodology 9/32
-\begin{frame}{PySR benchmark fits of $\tAmp_{2B}^{\text{Re}}$ across staple extents}
-\centering\includegraphics[width=0.98\linewidth,height=0.70\textheight,keepaspectratio]{01_A2B_PySR_Benchmark_Fits.pdf}
+% paper PySR panel, with its baked-in panel letter masked
+\providecommand{\pysrpanel}[2][0.495]{\begin{tikzpicture}
+  \node[inner sep=0,anchor=south west] (p) {\includegraphics[width=#1\textwidth]{figures/paper/pysr/#2.pdf}};
+  \fill[white] (p.north west) rectangle ([xshift=0.12*#1*\textwidth,yshift=-0.055*#1*\textwidth]p.north west);
+\end{tikzpicture}}
 
-\small $C=11,14,16,17$ at $\eta=6,7,8,10$, $P_L=-1$, $|\vect b|\ge3a$.
-The exponential-$\eta$ models track the fitted grid; pure power-law-$\eta$ forms show tension at the ends of the staple range.
+\begin{frame}{PySR benchmark fits at $P_L=-2$: $\eta=6,7$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}cc@{}}
+    \pysrpanel[0.47]{bench_eta6} &
+    \pysrpanel[0.47]{bench_eta7}
+  \end{tabular}}\\[1mm]
+  \includegraphics[width=0.9\textwidth]{figures/paper/pysr/bench_legend.pdf}\\[1mm]
+  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The exponential-$\eta$ models ($C=13,15,17$) describe the data better than the power-law-$\eta$ model ($C=11$).
 \end{frame}
 
-% Fitting methodology 10/32
-\begin{frame}{Gaussian diagnostic for $\tAmp_{2B}^{\text{Re}}$ and the limitation of PySR models}
-\begin{columns}[c]
-\begin{column}{0.55\textwidth}\centering
-\includegraphics[width=\linewidth]{02_Gaussian_StraightLine_Test.pdf}
-\end{column}
-\begin{column}{0.43\textwidth}\small
-\begin{itemize}
-\item A Gaussian is a straight line in $\log\tAmp$ versus $b^2$; the data bend upward.
-\item Discovered spatial forms depend only on $b_L^2+b_T^2=b^2$.
-\item At fixed invariant $b^2$, they have no $P\cdot b$ dependence and cannot provide the required longitudinal Fourier profile.
-\end{itemize}
-\end{column}\end{columns}
-\keymsg{Use symbolic regression to guide the spatial tail and staple profile; introduce and test longitudinal dependence explicitly.}
+\begin{frame}{PySR benchmark fits at $P_L=-2$: $\eta=8,10$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}cc@{}}
+    \pysrpanel[0.47]{bench_eta8} &
+    \pysrpanel[0.47]{bench_eta10}
+  \end{tabular}}\\[1mm]
+  \includegraphics[width=0.9\textwidth]{figures/paper/pysr/bench_legend.pdf}\\[1mm]
+  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The exponential-$\eta$ models ($C=13,15,17$) describe the data better than the power-law-$\eta$ model ($C=11$).
 \end{frame}
 
-% Fitting methodology 11/32
-\begin{frame}{Direct test of exponential decay of $\tAmp_{2B}^{\text{Re}}$ in $|\vect b|$}
-\begin{columns}[c]
-\begin{column}{0.55\textwidth}\centering
-\includegraphics[width=\linewidth]{03_Exponential_b_StraightLine_Test.pdf}
-\end{column}
-\begin{column}{0.43\textwidth}\small
+\begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=6,7$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}cc@{}}
+    \pysrpanel[0.49]{gauss_eta6} &
+    \pysrpanel[0.49]{gauss_eta7}
+  \end{tabular}}\\[1mm]
+  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. The data curve upward away from the Gaussian.
+\end{frame}
+
+\begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=8,10$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}cc@{}}
+    \pysrpanel[0.49]{gauss_eta8} &
+    \pysrpanel[0.49]{gauss_eta10}
+  \end{tabular}}\\[1mm]
+  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. The data curve upward away from the Gaussian.
+\end{frame}
+
+\begin{frame}{Limitation of the PySR models}
 \begin{itemize}
-\item Over $3\le|\vect b|/a\le8.2$, $e^{-c|\vect b|}$ describes the real unpolarized amplitude about as well as a power law.
-\item Direct search-objective values: 2.63 without offset, 2.26 with offset; PySR $C=16$: 2.03.
-\item No square-root operator was supplied; the Lorentzian operator makes power laws cheaper in expression complexity.
+\item From $C=7$ to $C=17$, every model depends on $b_L$ and $b_T$ only through nearly equal scales (at $C=13,15$ they differ by at most 4\%).
+\item So these expressions are almost independent of $P\cdot b$ at fixed $b^2$, and cannot describe the $P\cdot b$ dependence that the Fourier transform to $x$ requires.
 \end{itemize}
-\end{column}\end{columns}
-\keymsg{Absence from the Pareto front is not, by itself, evidence against exponential decay.}
+\keymsg{PySR guides the $b^2$ and $\eta$ dependence; the $P\cdot b$ dependence is determined by explicit fits.}
+\end{frame}
+
+\begin{frame}{Exponential decay in $|\vect b|$ at $P_L=-2$: $\eta=6,7,8$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}ccc@{}}
+    \pysrpanel[0.333]{exp_eta6} &
+    \pysrpanel[0.333]{exp_eta7} &
+    \pysrpanel[0.333]{exp_eta8}
+  \end{tabular}}\\[1mm]
+  \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
+  \small $A\,e^{-c|\vect b|}e^{-f\eta}$: $c=0.685$, loss $\mathcal L=1.42$ (1.31 with offset); PySR $C=13,15,17$: $\mathcal L=1.61,\,1.38,\,1.26$.\\ About as good as the power law over $3\le|\vect b|/a\le8.2$, with fewer parameters.
+\end{frame}
+
+\begin{frame}{Exponential decay in $|\vect b|$ at $P_L=-2$: $\eta=9,10$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}cc@{}}
+    \pysrpanel[0.47]{exp_eta9} &
+    \pysrpanel[0.47]{exp_eta10}
+  \end{tabular}}\\[1mm]
+  \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
+  \small The library has no $|\vect b|$ primitive; this form costs more nodes, and its loss (1.42) is already beaten by $C=15$ (1.38).
+
+  \keymsg{Absence from the Pareto front is not evidence against exponential decay.}
 \end{frame}
 
 % Fitting methodology 12/32

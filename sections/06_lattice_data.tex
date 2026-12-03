@@ -365,75 +365,68 @@
 \end{frame}
 
 % Slide 33
-\begin{frame}{Amplitudes at $P_L=-1$ \ ($\zetahat=0.090772$): 3D view}
-  \centering
-  \begin{tabular}{cc}
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ReA2B_Pb_bsq_PL-1_3D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ImA2B_Pb_bsq_PL-1_3D.pdf} \\
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ReA12B_Pb_bsq_PL-1_3D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ImA12B_Pb_bsq_PL-1_3D.pdf}
-  \end{tabular}\\
-  {\scriptsize $\tAmp_{2B}^{\text{Re}}$, $\tAmp_{2B}^{\text{Im}}$ (top); $\tAmp_{12B}^{\text{Re}}$, $\tAmp_{12B}^{\text{Im}}$ (bottom) vs $\eta|v|/a$ and $(P\cdot b)\hat L/(2\pi)$, colored by $b^2/a^2$}
-\end{frame}
+% paper panel, with its baked-in panel letter (top left corner) masked
+\providecommand{\amppanel}[1]{\begin{tikzpicture}
+  \node[inner sep=0,anchor=south west] (p) {\includegraphics[height=0.33\textheight]{figures/paper/amps/#1.pdf}};
+  \fill[white] (p.north west) rectangle ([xshift=0.085\textheight,yshift=-0.033\textheight]p.north west);
+\end{tikzpicture}}
 
-% Same amplitudes as the previous slide, now against b_L with b_T as the colour
-\begin{frame}{Amplitudes at $P_L=-1$ \ ($\zetahat=0.090772$): 3D view in $b_L$, $b_T$}
+\begin{frame}{Amplitude $\tAmp_{2B}^{\text{Re}}$ at $P_L=-1,-2$}
   \centering
   \begin{tabular}{cc}
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ReA2B_PL-1_3D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ImA2B_PL-1_3D.pdf} \\
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ReA12B_PL-1_3D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 487 0, clip]{ImA12B_PL-1_3D.pdf}
+    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+    \amppanel{amp3d_ReA2B_PL1} &
+    \amppanel{amp3d_ReA2B_PL2} \\
+    \amppanel{amp2d_eta8_ReA2B_PL1} &
+    \amppanel{amp2d_eta8_ReA2B_PL2}
   \end{tabular}\\
-  {\scriptsize $\tAmp_{2B}^{\text{Re}}$, $\tAmp_{2B}^{\text{Im}}$ (top); $\tAmp_{12B}^{\text{Re}}$, $\tAmp_{12B}^{\text{Im}}$ (bottom) vs $\eta|v|/a$ and $b_L/a$, colored by $b_T/a$}
-\end{frame}
-
-% Slide 34
-\begin{frame}{Amplitudes at $P_L=-1$: slices at $\eta|v|/a=8$}
-  \centering
-  \begin{tabular}{cc}
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA2B_Pb_bsq_eta8_PL-1_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA2B_Pb_bsq_eta8_PL-1_2D.pdf} \\
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA12B_Pb_bsq_eta8_PL-1_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA12B_Pb_bsq_eta8_PL-1_2D.pdf}
-  \end{tabular}
+  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
   \begin{itemize}
-    \item Parity checks pass: Re even, Im odd in $P\cdot b$. \ $\tAmp_{12B}^{\text{Im}}$ is consistent with zero $\Rightarrow$ dropped.
+    \item Parity check: even in $b_L$.
   \end{itemize}
 \end{frame}
 
-\begin{frame}{Amplitudes at $P_L=-1$: slices at $\eta|v|/a=8$ in $b_L$, colored by $b_T$}
+\begin{frame}{Amplitude $\tAmp_{2B}^{\text{Im}}$ at $P_L=-1,-2$}
   \centering
   \begin{tabular}{cc}
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA2B_eta8_PL-1_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA2B_eta8_PL-1_2D.pdf} \\
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA12B_eta8_PL-1_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA12B_eta8_PL-1_2D.pdf}
-  \end{tabular}
+    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+    \amppanel{amp3d_ImA2B_PL1} &
+    \amppanel{amp3d_ImA2B_PL2} \\
+    \amppanel{amp2d_eta8_ImA2B_PL1} &
+    \amppanel{amp2d_eta8_ImA2B_PL2}
+  \end{tabular}\\
+  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
   \begin{itemize}
-    \item Same data as the previous slide, plotted against $b_L/a$ with one colour per $b_T/a$.
+    \item Parity check: odd in $b_L$.
   \end{itemize}
 \end{frame}
 
-% Slide 35
-\begin{frame}{Amplitudes at $P_L=-4$ \ ($\zetahat=0.785756$): slices at $\eta|v|/a=8$}
+\begin{frame}{Amplitude $\tAmp_{12B}^{\text{Re}}$ at $P_L=-1,-2$}
   \centering
   \begin{tabular}{cc}
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA2B_Pb_bsq_eta8_PL-4_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA2B_Pb_bsq_eta8_PL-4_2D.pdf} \\
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA12B_Pb_bsq_eta8_PL-4_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA12B_Pb_bsq_eta8_PL-4_2D.pdf}
+    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+    \amppanel{amp3d_ReA12B_PL1} &
+    \amppanel{amp3d_ReA12B_PL2} \\
+    \amppanel{amp2d_eta8_ReA12B_PL1} &
+    \amppanel{amp2d_eta8_ReA12B_PL2}
   \end{tabular}\\
-  {\scriptsize Same layout as $P_L=-1$; the highest momentum reaches the widest range in $P\cdot b$.}
+  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
+  \begin{itemize}
+    \item Parity check: even in $b_L$.
+  \end{itemize}
 \end{frame}
 
-\begin{frame}{Amplitudes at $P_L=-4$ \ ($\zetahat=0.785756$): slices at $\eta|v|/a=8$ in $b_L$, colored by $b_T$}
+\begin{frame}{Amplitude $\tAmp_{12B}^{\text{Im}}$ at $P_L=-1,-2$}
   \centering
   \begin{tabular}{cc}
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA2B_eta8_PL-4_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA2B_eta8_PL-4_2D.pdf} \\
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ReA12B_eta8_PL-4_2D.pdf} &
-    \includegraphics[height=0.39\textheight, trim=0 0 500 0, clip]{ImA12B_eta8_PL-4_2D.pdf}
+    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+    \amppanel{amp3d_ImA12B_PL1} &
+    \amppanel{amp3d_ImA12B_PL2} \\
+    \amppanel{amp2d_eta8_ImA12B_PL1} &
+    \amppanel{amp2d_eta8_ImA12B_PL2}
   \end{tabular}\\
-  {\scriptsize Same data as the previous slide, plotted against $b_L/a$ with one colour per $b_T/a$.}
+  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
+  \begin{itemize}
+    \item No discernible signal $\Rightarrow$ dropped from the fits.
+  \end{itemize}
 \end{frame}

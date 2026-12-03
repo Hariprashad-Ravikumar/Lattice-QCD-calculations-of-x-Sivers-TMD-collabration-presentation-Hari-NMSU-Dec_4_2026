@@ -367,66 +367,95 @@
 % Slide 33
 % paper panel, with its baked-in panel letter (top left corner) masked
 \providecommand{\amppanel}[1]{\begin{tikzpicture}
-  \node[inner sep=0,anchor=south west] (p) {\includegraphics[height=0.33\textheight]{figures/paper/amps/#1.pdf}};
-  \fill[white] (p.north west) rectangle ([xshift=0.085\textheight,yshift=-0.033\textheight]p.north west);
+  \node[inner sep=0,anchor=south west] (p) {\includegraphics[width=0.495\textwidth]{figures/paper/amps/#1.pdf}};
+  \path (p.south west) -- (p.north east);
+  \fill[white] (p.north west) rectangle ([xshift=0.06\textwidth,yshift=-0.027\textwidth]p.north west);
 \end{tikzpicture}}
 
-\begin{frame}{Amplitude $\tAmp_{2B}^{\text{Re}}$ at $P_L=-1,-2$}
+\begin{frame}{$\tAmp_{2B}^{\text{Re}}$ at $P_L=-1,-2$: 3D}
   \centering
-  \begin{tabular}{cc}
-    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp3d_ReA2B_PL1} &
-    \amppanel{amp3d_ReA2B_PL2} \\
+    \amppanel{amp3d_ReA2B_PL2}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $\eta|v|/a$ and $b_L/a$. Colour: $b_T/a$.}
+\end{frame}
+
+\begin{frame}{$\tAmp_{2B}^{\text{Re}}$ at $P_L=-1,-2$: slices at $\eta|v|/a=8$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp2d_eta8_ReA2B_PL1} &
     \amppanel{amp2d_eta8_ReA2B_PL2}
-  \end{tabular}\\
-  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
-  \begin{itemize}
-    \item Parity check: even in $b_L$.
-  \end{itemize}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $b_L/a$. Colour: $b_T/a$.}
 \end{frame}
 
-\begin{frame}{Amplitude $\tAmp_{2B}^{\text{Im}}$ at $P_L=-1,-2$}
+\begin{frame}{$\tAmp_{2B}^{\text{Im}}$ at $P_L=-1,-2$: 3D}
   \centering
-  \begin{tabular}{cc}
-    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp3d_ImA2B_PL1} &
-    \amppanel{amp3d_ImA2B_PL2} \\
+    \amppanel{amp3d_ImA2B_PL2}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $\eta|v|/a$ and $b_L/a$. Colour: $b_T/a$.}
+\end{frame}
+
+\begin{frame}{$\tAmp_{2B}^{\text{Im}}$ at $P_L=-1,-2$: slices at $\eta|v|/a=8$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp2d_eta8_ImA2B_PL1} &
     \amppanel{amp2d_eta8_ImA2B_PL2}
-  \end{tabular}\\
-  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
-  \begin{itemize}
-    \item Parity check: odd in $b_L$.
-  \end{itemize}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $b_L/a$. Colour: $b_T/a$.}
 \end{frame}
 
-\begin{frame}{Amplitude $\tAmp_{12B}^{\text{Re}}$ at $P_L=-1,-2$}
+\begin{frame}{$\tAmp_{12B}^{\text{Re}}$ at $P_L=-1,-2$: 3D}
   \centering
-  \begin{tabular}{cc}
-    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp3d_ReA12B_PL1} &
-    \amppanel{amp3d_ReA12B_PL2} \\
+    \amppanel{amp3d_ReA12B_PL2}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $\eta|v|/a$ and $b_L/a$. Colour: $b_T/a$.}
+\end{frame}
+
+\begin{frame}{$\tAmp_{12B}^{\text{Re}}$ at $P_L=-1,-2$: slices at $\eta|v|/a=8$}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp2d_eta8_ReA12B_PL1} &
     \amppanel{amp2d_eta8_ReA12B_PL2}
-  \end{tabular}\\
-  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
-  \begin{itemize}
-    \item Parity check: even in $b_L$.
-  \end{itemize}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $b_L/a$. Colour: $b_T/a$.}
 \end{frame}
 
-\begin{frame}{Amplitude $\tAmp_{12B}^{\text{Im}}$ at $P_L=-1,-2$}
+\begin{frame}{$\tAmp_{12B}^{\text{Im}}$ at $P_L=-1,-2$: 3D\\{\normalsize (no discernible signal $\Rightarrow$ dropped from the fits)}}
   \centering
-  \begin{tabular}{cc}
-    {\scriptsize $P_L=-1$ \ ($\zetahat=0.090772$)} & {\scriptsize $P_L=-2$ \ ($\zetahat=0.294367$)} \\
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp3d_ImA12B_PL1} &
-    \amppanel{amp3d_ImA12B_PL2} \\
+    \amppanel{amp3d_ImA12B_PL2}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $\eta|v|/a$ and $b_L/a$. Colour: $b_T/a$.}
+\end{frame}
+
+\begin{frame}{$\tAmp_{12B}^{\text{Im}}$ at $P_L=-1,-2$: slices at $\eta|v|/a=8$\\{\normalsize (no discernible signal $\Rightarrow$ dropped from the fits)}}
+  \centering
+  \makebox[\textwidth][c]{%
+  \begin{tabular}{@{}c@{}c@{}}
+    {\small $P_L=-1$ \ ($\zetahat=0.090772$)} & {\small $P_L=-2$ \ ($\zetahat=0.294367$)} \\[1mm]
     \amppanel{amp2d_eta8_ImA12B_PL1} &
     \amppanel{amp2d_eta8_ImA12B_PL2}
-  \end{tabular}\\
-  {\scriptsize Top: vs $\eta|v|/a$ and $b_L/a$. Bottom: vs $b_L/a$ at $\eta|v|/a=8$. Colour: $b_T/a$.}
-  \begin{itemize}
-    \item No discernible signal $\Rightarrow$ dropped from the fits.
-  \end{itemize}
+  \end{tabular}}\\[1mm]
+  {\scriptsize Plotted vs $b_L/a$. Colour: $b_T/a$.}
 \end{frame}

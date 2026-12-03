@@ -228,29 +228,19 @@ Loss $<2$ & \textbf{6 seeds} & \textbf{5 seeds} \\
 \keymsg{PySR guides the $b^2$ and $\eta$ dependence; the $P\cdot b$ dependence is determined by explicit fits.}
 \end{frame}
 
-\begin{frame}{Exponential decay in $|\vect b|$ at $P_L=-2$: $\eta=6,7,8$}
+\begin{frame}{Exponential decay in $|\vect b|$ at $P_L=-2$: $\eta=6$--$10$}
   \centering
   \makebox[\textwidth][c]{%
   \begin{tabular}{@{}ccc@{}}
-    \pysrpanel[0.333]{exp_eta6} &
-    \pysrpanel[0.333]{exp_eta7} &
-    \pysrpanel[0.333]{exp_eta8}
+    \pysrpanel[0.275]{exp_eta6} &
+    \pysrpanel[0.275]{exp_eta7} &
+    \pysrpanel[0.275]{exp_eta8} \\
+    \pysrpanel[0.275]{exp_eta9} &
+    \pysrpanel[0.275]{exp_eta10} &
+    \raisebox{0.065\textwidth}{\includegraphics[trim=100 74 62 63,clip,width=0.2\textwidth]{figures/paper/pysr/exp_legend.pdf}}
   \end{tabular}}\\[1mm]
-  \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
-  \small $A\,e^{-c|\vect b|}e^{-f\eta}$: $c=0.685$, loss $\mathcal L=1.42$ (1.31 with offset); PySR (seed 1) $C=12$: $\mathcal L=1.89$, with one common rate $0.624$ for $\eta$ and $|\vect b|$.\\ The direct fit, with two separate rates, describes the data better.
-\end{frame}
-
-\begin{frame}{Exponential decay in $|\vect b|$ at $P_L=-2$: $\eta=9,10$}
-  \centering
-  \makebox[\textwidth][c]{%
-  \begin{tabular}{@{}cc@{}}
-    \pysrpanel[0.47]{exp_eta9} &
-    \pysrpanel[0.47]{exp_eta10}
-  \end{tabular}}\\[1mm]
-  \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
-  \small PySR finds this form on its own (seed 1, $C=12$, loss 1.89); other seeds reach loss 1.22--1.37.
-
-  \keymsg{The direct exponential fit ($\mathcal L=1.42$) is about as good as the power law ($\mathcal L=1.50$).}
+  \footnotesize Direct fit $A\,e^{-c|\vect b|}e^{-f\eta}$: $c=0.685$, loss $\mathcal L=1.42$. PySR $C=12$: $1.89$; other seeds: $1.22$--$1.37$.\\
+  \textbf{The direct exponential fit ($\mathcal L=1.42$) is about as good as the power law ($\mathcal L=1.50$).}
 \end{frame}
 
 \begin{frame}{What the $P_L=-2$ study shows for $\tAmp_{2B}^{\text{Re}}$}

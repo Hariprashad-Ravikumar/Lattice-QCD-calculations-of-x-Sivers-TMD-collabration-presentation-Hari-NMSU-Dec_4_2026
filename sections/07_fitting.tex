@@ -111,6 +111,7 @@ Nesting limits & No $\exp$ or $\operatorname{decay}$ nested inside $\exp$ or $\o
 \begin{itemize}
 \item Genetic programming evolves expressions and parameters together.
 \item The operator library affects which functional forms are inexpensive to discover.
+\item Second run: one added operator, $\exp(-\sqrt{x^2+y^2})$, so exponential decay in $|\vect b|$ costs the same as $\operatorname{lor}$; same data, loss and 100 iterations, seeds 0--9.
 \end{itemize}
 \end{frame}
 
@@ -154,6 +155,26 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
 \item The search first isolates the staple decay $e^{-f\eta}$, Lorentzian denominators appear from $C=5$ (not listed); no Gaussian profile appears on the front.
 \item At $C=13$ an exponential in $\eta$ overtakes the power law in $\eta$. $C=13,15$ balance accuracy and simplicity.
 \item From $C=19$ the search adds extra terms in $b_L$ alone (loss below 1 for $C\ge21$).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{PySR with an exponential-in-$|\vect b|$ operator (uncorrelated fits)}
+\small\centering
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{llcc}
+\toprule
+Falloff in $|\vect b|$ (run) & $\tAmp_{2B}^{\text{Re}}$ & $C$ & Loss \\
+\midrule
+Exponential (added operator) & $11.3\,e^{-0.570\eta}\,e^{-0.686|\vect b|/a}$ & 13 & 1.42 \\
+Power law (original run) & $9.715\,(1+b_L^2/6.19+b_T^2/5.73)^{-2}\,e^{-0.570\eta}$ & 13 & 1.61 \\
+Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\eta}$ & 15 & 1.38 \\
+\bottomrule
+\end{tabular}
+\begin{itemize}
+\item With the added operator, PySR finds exponential-in-$|\vect b|$ models about as good as the power-law ones.
+\item The common staple decay $e^{-0.57\eta}$ appears with both.
+\item Not every seed finds both families (best loss at $C\le13$ ranges from 1.38 to 4.0 across seeds); some low-loss models couple $\eta$ and $|\vect b|$.
+\item The loss differences are small and their significance is not tested: the data do not single out one form.
 \end{itemize}
 \end{frame}
 
@@ -208,7 +229,8 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
 
 \begin{frame}{Limitation of the PySR models}
 \begin{itemize}
-\item From $C=7$ to $C=17$, every model depends on $b_L$ and $b_T$ only through nearly equal scales (at $C=13,15$ they differ by at most 4\%).
+\item Original run, $C=7$ to $C=17$: every model depends on $b_L$ and $b_T$ only through nearly equal scales (at $C=13,15$ they differ by at most 4\%).
+\item The exponential-in-$|\vect b|$ model also depends only on $|\vect b|$.
 \item So these expressions are almost independent of $P\cdot b$ at fixed $b^2$, and cannot describe the $P\cdot b$ dependence that the Fourier transform to $x$ requires.
 \item Continued at fixed $b^2$, the $C=13$--$19$ models are singular at large $|b_L|$ (about $14a$ for $C=13$ at $b^2=9a^2$, beyond the data): not integrable, and not used for the transform.
 \end{itemize}
@@ -235,9 +257,9 @@ $C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
     \pysrpanel[0.47]{exp_eta10}
   \end{tabular}}\\[1mm]
   \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
-  \small The library has no $|\vect b|$ primitive; this form costs more nodes, and its loss (1.42) is already beaten by $C=15$ (1.38).
+  \small With an exponential-in-$|\vect b|$ operator added, PySR finds this form: $C=13$, loss 1.42, $c=0.686$.
 
-  \keymsg{Absence from the Pareto front is not evidence against exponential decay.}
+  \keymsg{Exponential and power-law falloff in $|\vect b|$ both describe $\tAmp_{2B}^{\text{Re}}$; $e^{-f\eta}$ appears with both.}
 \end{frame}
 
 % Fitting methodology 12/32

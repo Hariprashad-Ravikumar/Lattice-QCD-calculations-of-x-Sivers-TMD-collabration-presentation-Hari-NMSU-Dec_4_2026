@@ -102,8 +102,9 @@ First control the staple limit $\eta\to\infty$ at fixed $\hat\zeta$; the later r
 Target / inputs & $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$; $(\eta,b_L,b_T)$, $|\vect b|\ge3a$, $6\le\eta\le10$ \\[1mm]
 Binary operators & $+,-,\times,/,\operatorname{pow}(x,y)=x^y$, $\operatorname{lor}(x,y)=(1+x^2+y^2)^{-2}$ \\[1mm]
 Unary operators & $x^2$, $\exp(x)$, $\operatorname{decay}(x)=e^{-x}$ \\[1mm]
-Search size & 30 populations; 100 iterations; maximum tree complexity 28 \\[1mm]
-Operator limits & \texttt{pow}: $(-1,1)$; \texttt{lor}: $(10,10)$; \texttt{decay}: 10 \\[1mm]
+Exponential-in-$|\vect b|$ & $\operatorname{expr}(x,y)=\exp(-\sqrt{x^2+y^2})$, binary \\[1mm]
+Search size & 30 populations; 100 iterations; maximum tree complexity 28; ten random seeds (0--9) \\[1mm]
+Operator limits & \texttt{pow}: $(-1,1)$; \texttt{lor}, \texttt{expr}: $(10,10)$; \texttt{decay}: 10 \\[1mm]
 Nesting limits & No $\exp$ or $\operatorname{decay}$ nested inside $\exp$ or $\operatorname{decay}$ \\
 \bottomrule
 \end{tabular}
@@ -111,7 +112,8 @@ Nesting limits & No $\exp$ or $\operatorname{decay}$ nested inside $\exp$ or $\o
 \begin{itemize}
 \item Genetic programming evolves expressions and parameters together.
 \item The operator library affects which functional forms are inexpensive to discover.
-\item Second run: one added operator, $\exp(-\sqrt{x^2+y^2})$, so exponential decay in $|\vect b|$ costs the same as $\operatorname{lor}$; same data, loss and 100 iterations, seeds 0--9.
+\item With $\operatorname{expr}$, exponential decay in $|\vect b|$ costs the same as the power-law building block $\operatorname{lor}$.
+\item Shown next: seed 6, the seed with the lowest loss at $C=15$.
 \end{itemize}
 \end{frame}
 
@@ -133,48 +135,50 @@ It rejects only gross growth; it does not test decay in $P\cdot b$ at fixed $b^2
 % Fitting methodology 8/32
 \begin{frame}{Selected PySR models for $\tAmp_{2B}^{\text{Re}}$ at $P_L=-2$ (uncorrelated fits)}
 \scriptsize\centering
-\renewcommand{\arraystretch}{1.1}
+\renewcommand{\arraystretch}{1.12}
 \begin{tabular}{rrl}
 \toprule
-$C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$ \\
+$C$ & Loss & Expression $\tAmp_{2B}^{\text{Re}}(\eta,b_L,b_T)$, seed 6;\quad $|\vect b|^2=b_L^2+b_T^2$ in units of $a$ \\
 \midrule
 1 & 72.06 & $0.00328$ \\
 3 & 48.89 & $(0.4693)^\eta\approx e^{-0.757\eta}$ \\
 4 & 48.03 & $\exp(-\eta^{0.851})$ \\
-7 & 29.71 & $19.64\,/\,[\eta\,(1+b_L^2+b_T^2)^{2}]$ \\
-9 & 5.89 & $(9.475/\eta)^{4.065}\,(1+b_L^2+b_T^2)^{-2}$ \\
-11 & 2.54 & $(7.034/\eta)^{4.123}\,(1+b_L^2+b_T^2)^{-1.56}$ \\
-\rowcolor{blue!10} 13 & 1.61 & $9.715\,(1+b_L^2/6.19+b_T^2/5.73)^{-2}\,e^{-0.570\eta}$ \\
-\rowcolor{blue!10} 15 & 1.38 & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\eta}$ \\
-17 & 1.26 & $4.172\,(1+b_L^2/15.4+b_T^2/14.8)^{-2.64}\,e^{-0.542\eta}-0.000396$ \\
-19 & 1.05 & $4.848\,e^{-0.570\eta}\,[(1+b_L^2/22.0+b_T^2/18.9)^{-3.35}+(6.83+b_L^2)^{-2}]$ \\
+5 & 35.74 & $\exp(-0.658\sqrt{b_L^2+\eta^2})$ \\
+8 & 10.93 & $e^{-0.407(\eta+|\vect b|)}$ \\
+10 & 1.89 & $12.4\,e^{-0.624(\eta+|\vect b|)}$ \\
+12 & 1.44 & $5.99\,\eta^{0.674}\,e^{-0.674(\eta+|\vect b|)}$ \\
+\rowcolor{blue!10} 13 & 1.42 & $11.3\,e^{-0.570\eta}\,e^{-0.686|\vect b|}$ \\
+\rowcolor{blue!10} 15 & 1.31 & $8.70\,e^{-0.545\eta}\,e^{-0.656|\vect b|}-0.00034$ \\
+17 & 1.28 & $e^{-0.683|\vect b|}\exp\big[-\sqrt{(2.77-0.607\eta)^2+g(b_T)^2}\big]$, $g=e^{-\sqrt{(0.957/b_T)^2+0.474^2}}$ \\
 \bottomrule
 \end{tabular}
 \small
 \begin{itemize}
-\item The search first isolates the staple decay $e^{-f\eta}$, Lorentzian denominators appear from $C=5$ (not listed); no Gaussian profile appears on the front.
-\item At $C=13$ an exponential in $\eta$ overtakes the power law in $\eta$. $C=13,15$ balance accuracy and simplicity.
-\item From $C=19$ the search adds extra terms in $b_L$ alone (loss below 1 for $C\ge21$).
+\item The search first isolates a decay in $\eta$; exponential falloff in $|\vect b|$ appears from $C=8$; no Gaussian profile appears on the front.
+\item The loss drops sharply up to $C\approx13$ and only slowly after. $C=13,15$ balance accuracy and simplicity.
 \end{itemize}
 \end{frame}
 
-\begin{frame}{PySR with an exponential-in-$|\vect b|$ operator (uncorrelated fits)}
-\small\centering
-\renewcommand{\arraystretch}{1.35}
+\begin{frame}{PySR finds both exponential and power-law falloff in $|\vect b|$}
+\small
+Same library, different random seeds (uncorrelated fits):
+\medskip
+
+\centering\renewcommand{\arraystretch}{1.5}
 \begin{tabular}{llcc}
 \toprule
-Falloff in $|\vect b|$ (run) & $\tAmp_{2B}^{\text{Re}}$ & $C$ & Loss \\
+Falloff in $|\vect b|$ (seed) & $\tAmp_{2B}^{\text{Re}}$ & $C$ & Loss \\
 \midrule
-Exponential (added operator) & $11.3\,e^{-0.570\eta}\,e^{-0.686|\vect b|/a}$ & 13 & 1.42 \\
-Power law (original run) & $9.715\,(1+b_L^2/6.19+b_T^2/5.73)^{-2}\,e^{-0.570\eta}$ & 13 & 1.61 \\
-Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\eta}$ & 15 & 1.38 \\
+Exponential (6) & $11.3\,e^{-0.570\eta}\,e^{-0.686|\vect b|}$ & 13 & 1.42 \\
+Power law (1) & $25.0\,e^{-0.569\eta}\,\big[(1+|\vect b|^2)^{-1.19}-0.0057\big]$ & 14 & 1.50 \\
 \bottomrule
 \end{tabular}
+\medskip
 \begin{itemize}
-\item With the added operator, PySR finds exponential-in-$|\vect b|$ models about as good as the power-law ones.
-\item The common staple decay $e^{-0.57\eta}$ appears with both.
-\item Not every seed finds both families (best loss at $C\le13$ ranges from 1.38 to 4.0 across seeds); some low-loss models couple $\eta$ and $|\vect b|$.
-\item The loss differences are small and their significance is not tested: the data do not single out one form.
+\item Ten seeds, best model at $C\le15$: exponential in five, power law in five.
+\item The search is stochastic: the family depends on the seed.
+\item The loss differences are small: the data do not distinguish the two forms.
+\item Several seeds find a common $e^{-f\eta}$; direct fits favour it over a power of $\eta$.
 \end{itemize}
 \end{frame}
 
@@ -193,7 +197,7 @@ Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\
     \pysrpanel[0.47]{bench_eta7}
   \end{tabular}}\\[1mm]
   \includegraphics[width=0.9\textwidth]{figures/paper/pysr/bench_legend.pdf}\\[1mm]
-  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The $C=13$--$17$ models describe the data better than $C=11$.
+  \small PySR (seed 6) $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=1.87,\,1.40,\,1.30,\,1.26$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The $C=13$--$17$ models describe the data better than $C=11$.
 \end{frame}
 
 \begin{frame}{PySR benchmark fits at $P_L=-2$: $\eta=8,10$}
@@ -204,7 +208,7 @@ Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\
     \pysrpanel[0.47]{bench_eta10}
   \end{tabular}}\\[1mm]
   \includegraphics[width=0.9\textwidth]{figures/paper/pysr/bench_legend.pdf}\\[1mm]
-  \small PySR $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=2.51,\,1.59,\,1.36,\,1.24$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The $C=13$--$17$ models describe the data better than $C=11$.
+  \small PySR (seed 6) $C=11,13,15,17$: $\chi^2/\mathrm{DoF}=1.87,\,1.40,\,1.30,\,1.26$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ The $C=13$--$17$ models describe the data better than $C=11$.
 \end{frame}
 
 \begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=6,7$}
@@ -229,10 +233,9 @@ Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\
 
 \begin{frame}{Limitation of the PySR models}
 \begin{itemize}
-\item Original run, $C=7$ to $C=17$: every model depends on $b_L$ and $b_T$ only through nearly equal scales (at $C=13,15$ they differ by at most 4\%).
-\item The exponential-in-$|\vect b|$ model also depends only on $|\vect b|$.
-\item So these expressions are almost independent of $P\cdot b$ at fixed $b^2$, and cannot describe the $P\cdot b$ dependence that the Fourier transform to $x$ requires.
-\item Continued at fixed $b^2$, the $C=13$--$19$ models are singular at large $|b_L|$ (about $14a$ for $C=13$ at $b^2=9a^2$, beyond the data): not integrable, and not used for the transform.
+\item Seed 6, $C=8$ to $C=15$: every model depends on $b_L$ and $b_T$ only through $|\vect b|$ ($C=17$ adds a factor in $b_T$).
+\item So at fixed $b^2$ these expressions carry no separate $P\cdot b$ dependence, which the Fourier transform to $x$ requires.
+\item The $C=15$ model tends to a small negative constant at large $|\vect b|$, so it is not used outside the data range.
 \end{itemize}
 \keymsg{PySR guides the $b^2$ and $\eta$ dependence; the $P\cdot b$ dependence is determined by explicit fits.}
 \end{frame}
@@ -246,7 +249,7 @@ Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\
     \pysrpanel[0.333]{exp_eta8}
   \end{tabular}}\\[1mm]
   \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
-  \small $A\,e^{-c|\vect b|}e^{-f\eta}$: $c=0.685$, loss $\mathcal L=1.42$ (1.31 with offset); PySR $C=13,15,17$: $\mathcal L=1.61,\,1.38,\,1.26$.\\ About as good as the power law over $3\le|\vect b|/a\le8.2$, with fewer parameters.
+  \small $A\,e^{-c|\vect b|}e^{-f\eta}$: $c=0.685$, loss $\mathcal L=1.42$ (1.31 with offset); PySR (seed 6) $C=13,15,17$: $\mathcal L=1.42,\,1.31,\,1.28$.\\ The direct fit and the PySR models agree over $3\le|\vect b|/a\le8.2$.
 \end{frame}
 
 \begin{frame}{Exponential decay in $|\vect b|$ at $P_L=-2$: $\eta=9,10$}
@@ -257,9 +260,20 @@ Power law (original run) & $4.596\,(1+b_L^2/21.2+b_T^2/20.4)^{-3.23}\,e^{-0.570\
     \pysrpanel[0.47]{exp_eta10}
   \end{tabular}}\\[1mm]
   \makebox[\textwidth][c]{\includegraphics[trim=100 74 62 63,clip,height=0.095\textheight]{figures/paper/pysr/exp_legend.pdf}}\\
-  \small With an exponential-in-$|\vect b|$ operator added, PySR finds this form: $C=13$, loss 1.42, $c=0.686$.
+  \small PySR finds this form on its own: seed 6, $C=13$, loss 1.42, $c=0.686$, $f=0.570$.
 
-  \keymsg{Exponential and power-law falloff in $|\vect b|$ both describe $\tAmp_{2B}^{\text{Re}}$; $e^{-f\eta}$ appears with both.}
+  \keymsg{An exponential falloff in $|\vect b|$ describes $\tAmp_{2B}^{\text{Re}}$ about as well as a power law.}
+\end{frame}
+
+\begin{frame}{What the $P_L=-2$ study shows for $\tAmp_{2B}^{\text{Re}}$}
+\begin{itemize}
+\item For $3a\le|\vect b|\lesssim8.2a$ and $6\le\eta\le10$, the falloff in $|\vect b|$ is described about equally well by an exponential and by a Lorentzian power law.
+\item A Gaussian falloff in $|\vect b|$ is clearly disfavored (correlated $\Delta\chi^2\approx140$).
+\item Symbolic regression is consistent with this: depending on the seed, it chooses the exponential or the power law; no Gaussian appears.
+\end{itemize}
+\begin{block}{Scope}
+This is a statement about the $b^2$ dependence in the measured window. The $P\cdot b$ dependence needed for the $x$ transform is not determined by PySR; it comes from separate fits and modeling assumptions.
+\end{block}
 \end{frame}
 
 % Fitting methodology 12/32

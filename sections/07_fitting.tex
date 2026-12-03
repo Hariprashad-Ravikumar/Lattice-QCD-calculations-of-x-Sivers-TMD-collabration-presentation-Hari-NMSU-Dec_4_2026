@@ -219,26 +219,6 @@ Loss $<2$ & \textbf{6 seeds} & \textbf{5 seeds} \\
   \small PySR (seed 1) $C=11,12,14,16$: $\chi^2/\mathrm{DoF}=3.49,\,1.87,\,1.48,\,1.40$ (uncorrelated; parameters not subtracted from DoF). $P_L=-2$, $|\vect b|\ge3a$.\\ $C=12$ is exponential in $|\vect b|$; $C=11,14,16$ are power laws.
 \end{frame}
 
-\begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=6,7$}
-  \centering
-  \makebox[\textwidth][c]{%
-  \begin{tabular}{@{}cc@{}}
-    \pysrpanel[0.49]{gauss_eta6} &
-    \pysrpanel[0.49]{gauss_eta7}
-  \end{tabular}}\\[1mm]
-  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. Uncorrelated fits: the data prefer a heavier-than-Gaussian tail.
-\end{frame}
-
-\begin{frame}{Gaussian straight-line test at $P_L=-2$: $\eta=8,10$}
-  \centering
-  \makebox[\textwidth][c]{%
-  \begin{tabular}{@{}cc@{}}
-    \pysrpanel[0.49]{gauss_eta8} &
-    \pysrpanel[0.49]{gauss_eta10}
-  \end{tabular}}\\[1mm]
-  \small Dashed: best Gaussian, $c=0.076$, $\chi^2/\mathrm{DoF}=2.03$. Solid: Lorentzian $(1+0.041\,b^2)^{-3.48}$, $\chi^2/\mathrm{DoF}=1.42$.\\ Both share $e^{-f\eta}$, fitted to all $\eta$ at once. Uncorrelated fits: the data prefer a heavier-than-Gaussian tail.
-\end{frame}
-
 \begin{frame}{Limitation of the PySR models}
 \begin{itemize}
 \item Seed 1, $C=12$ and $C=14$: dependence on $b_L$ and $b_T$ only through $|\vect b|$ ($C=11,16$ use unequal scales for the two).
@@ -276,7 +256,7 @@ Loss $<2$ & \textbf{6 seeds} & \textbf{5 seeds} \\
 \begin{frame}{What the $P_L=-2$ study shows for $\tAmp_{2B}^{\text{Re}}$}
 \begin{itemize}
 \item For $3a\le|\vect b|\lesssim8.2a$ and $6\le\eta\le10$, the falloff in $|\vect b|$ is described about equally well by an exponential and by a Lorentzian power law.
-\item A Gaussian falloff in $|\vect b|$ is clearly disfavored (correlated $\Delta\chi^2\approx140$).
+\item A Gaussian falloff in $|\vect b|$ fits clearly worse.
 \item Symbolic regression is consistent with this: out of ten seeds, 6 find a good exponential and 5 a good power law (loss $<2$); no Gaussian appears.
 \end{itemize}
 \begin{block}{Scope}

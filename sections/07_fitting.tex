@@ -256,54 +256,78 @@ This is a statement about the $b^2$ dependence in the measured window. The $P\cd
 
 % ===== P_L=-2 fit story (paper Tables V-XI, XXI; Figs. 9-12, 30) =====
 \begin{frame}{Gaussian ans\"atze with $\eta$-dependent widths: all 16 combinations ($P_L=-2$)}
-\scriptsize\centering
+\centering\small
 $\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\exp\big[-c(\eta)\,(b_LP_L)^2-d(\eta)\,b^2\big]$\\[1mm]
-\renewcommand{\arraystretch}{1.05}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{l@{\hspace{3pt}}l@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c@{\hspace{3pt}}c}
-\toprule
+\renewcommand{\arraystretch}{1.1}
+\adjustbox{max width=\textwidth,max totalheight=0.63\textheight}{%
+\begin{tabular}{|l|l|c|c|c|c|c|c|c|c|c|}
+\hline
 $c(\eta)$ & $d(\eta)$ & $a$ & $c$ & $k_{c1}$ & $k_{c2}$ & $d$ & $k_{d1}$ & $k_{d2}$ & $f$ & $\chi^2/\mathrm{dof}$ \\
-\midrule
+\hline
 $c$ & $d$ & $2.09(14)$ & $-0.00169(68)$ &  &  & $0.0860(32)$ &  &  & $0.530(11)$ & $1.91(19)$ \\
+\hline
 $c$ & $d(1-k_{d1}/\eta)$ & $0.918(94)$ & $-0.00116(66)$ &  &  & $0.173(11)$ & $2.88(17)$ &  & $0.382(18)$ & $1.57(17)$ \\
+\hline
 $c$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $0.821(97)$ & $-0.00111(66)$ &  &  & $0.39(11)$ & $2.0(11)$ & $2.72(62)$ & $0.362(21)$ & $1.56(17)$ \\
+\hline
 $c$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $0.837(98)$ & $-0.00111(66)$ &  &  & $0.231(37)$ & $5.2(10)$ & $-9.1(41)$ & $0.365(20)$ & $1.57(17)$ \\
+\hline
 $c(1-k_{c1}/\eta)$ & $d$ & $1.52(12)$ & $0.0170(33)$ & $5.99(26)$ &  & $0.0840(31)$ &  &  & $0.474(13)$ & $1.74(18)$ \\
+\hline
 $c(1-k_{c1}/\eta)$ & $d(1-k_{d1}/\eta)$ & $0.934(97)$ & $0.0015(42)$ & $10(13)$ &  & $0.166(15)$ & $2.77(24)$ &  & $0.385(18)$ & $1.58(17)$ \\
+\hline
 $c(1-k_{c1}/\eta)$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $0.83(10)$ & $-0.0004(45)$ & $-10(336)$ &  & $0.39(12)$ & $2.0(12)$ & $2.71(64)$ & $0.363(22)$ & $1.57(17)$ \\
+\hline
 $c(1-k_{c1}/\eta)$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $0.85(10)$ & $-0.0001(32)$ & $0.0(15)\times10^{5}$ &  & $0.226(40)$ & $5.1(11)$ & $-9.0(43)$ & $0.367(21)$ & $1.58(17)$ \\
+\hline
 $c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d$ & $1.51(12)$ & $0.044(42)$ & $1.6(45)$ & $3.1(18)$ & $0.0839(31)$ &  &  & $0.473(13)$ & $1.75(18)$ \\
+\hline
 $c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d(1-k_{d1}/\eta)$ & $0.875(94)$ & $0.088(40)$ & $6.31(58)$ & $5.05(25)$ & $0.173(16)$ & $2.90(23)$ &  & $0.373(19)$ & $1.57(17)$ \\
+\hline
 $c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $0.86(11)$ & $0.072(60)$ & $6.33(71)$ & $5.07(31)$ & $0.23(18)$ & $-0.7(50)$ & $1.2(27)$ & $0.369(23)$ & $1.57(17)$ \\
+\hline
 $c(1+k_{c1}/\eta-k_{c2}/\sqrt{\eta})$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $0.88(11)$ & $0.093(59)$ & $6.30(55)$ & $5.05(24)$ & $0.167(56)$ & $2.6(30)$ & $1(12)$ & $0.375(22)$ & $1.57(17)$ \\
+\hline
 $c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d$ & $1.51(12)$ & $0.023(13)$ & $7.7(26)$ & $-11(16)$ & $0.0839(31)$ &  &  & $0.473(13)$ & $1.75(18)$ \\
+\hline
 $c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d(1-k_{d1}/\eta)$ & $0.881(94)$ & $0.023(12)$ & $13.0(14)$ & $-40.4(75)$ & $0.172(16)$ & $2.88(23)$ &  & $0.375(19)$ & $1.57(17)$ \\
+\hline
 $c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d(1+k_{d1}/\eta-k_{d2}/\sqrt{\eta})$ & $0.85(11)$ & $0.016(19)$ & $13.3(24)$ & $-41(12)$ & $0.27(18)$ & $0.3(37)$ & $1.7(21)$ & $0.368(23)$ & $1.58(17)$ \\
+\hline
 $c(1-k_{c1}/\eta-k_{c2}/\eta^2)$ & $d(1-k_{d1}/\eta-k_{d2}/\eta^2)$ & $0.88(11)$ & $0.022(18)$ & $13.0(15)$ & $-40.5(79)$ & $0.177(57)$ & $3.1(28)$ & $-1(11)$ & $0.374(22)$ & $1.58(17)$ \\
-\bottomrule
-\end{tabular}}\\[1mm]
-\footnotesize The transform to $x$ needs $c>0$. Best Gaussian: $\chi^2/\mathrm{dof}=1.56$, against $1.10$--$1.24$ for power-law forms.\\ Fits to $\tAmp_{2B}^{\text{Re}}$ alone, correlated $\chi^2$.
+\hline
+\end{tabular}}
+\\[1mm]\footnotesize The transform to $x$ needs $c>0$. Best Gaussian: $\chi^2/\mathrm{dof}=1.56$, against $1.10$--$1.24$ for power-law forms. Fits to $\tAmp_{2B}^{\text{Re}}$ alone, correlated $\chi^2$.
 \end{frame}
 
 \begin{frame}{Separable profiles for $\tAmp_{2B}^{\text{Re}}$: constant $c$ ($P_L=-2$)}
-\small\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\,L(b_LP_L)\,T(|\vect b|),\qquad b^2=b_L^2+b_T^2\]
-\footnotesize\centering\renewcommand{\arraystretch}{1.2}
-\begin{tabular}{llcc}
-\toprule
-Longitudinal $L$ & Transverse $T$ & $c$ & $\chi^2/\mathrm{dof}$ \\
-\midrule
-$e^{-c|b_LP_L|}$ & $e^{-d|\vect b|}$ & $-0.0126(49)$ & $1.25(15)$ \\
-$e^{-c|b_LP_L|}$ & $e^{-db^2}$ & $0.0010(49)$ & $1.95(19)$ \\
-$e^{-c|b_LP_L|}$ & $(1+db^2)^{-j_T}$ & $-0.0140(50)$ & $1.27(15)$ \\
-$e^{-c(b_LP_L)^2}$ & $e^{-d|\vect b|}$ & $-0.00123(54)$ & $1.26(15)$ \\
-$e^{-c(b_LP_L)^2}$ & $e^{-db^2}$ & $-0.00169(68)$ & $1.91(19)$ \\
-$e^{-c(b_LP_L)^2}$ & $(1+db^2)^{-j_T}$ & $-0.00102(58)$ & $1.29(15)$ \\
-$[1+c(b_LP_L)^2]^{-j}$ & $e^{-d|\vect b|}$ & $0.017(13)$ & $1.25(15)$ \\
-$[1+c(b_LP_L)^2]^{-j}$ & $e^{-db^2}$ & $-0.00359(28)$ & $1.90(19)$ \\
-$[1+c(b_LP_L)^2]^{-j}$ & $(1+db^2)^{-j_T}$ & $0.046(64)$ & $1.27(15)$ \\
-\bottomrule
-\end{tabular}
-
+\centering\small
+$\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\,L(b_LP_L)\,T(|\vect b|),\qquad b^2=b_L^2+b_T^2$\\[1mm]
+\renewcommand{\arraystretch}{1.25}
+\adjustbox{max width=\textwidth,max totalheight=0.55\textheight}{%
+\begin{tabular}{|l|l|c|c|c|c|c|c|c|}
+\hline
+Longitudinal & Transverse & $a$ & $c$ & $d$ & $f$ & $j$ & $j_T$ & $\chi^2/\mathrm{dof}$ \\
+\hline
+$e^{-c|b_LP_L|}$ & $e^{-d|\vect b|}$ & $6.76(51)$ & $-0.0126(49)$ & $0.634(18)$ & $0.531(11)$ &  &  & $1.25(15)$ \\
+\hline
+$e^{-c|b_LP_L|}$ & $e^{-d\,b^2}$ & $2.03(14)$ & $0.0010(49)$ & $0.0809(33)$ & $0.528(11)$ &  &  & $1.95(19)$ \\
+\hline
+$e^{-c|b_LP_L|}$ & $(1+d\,b^2)^{-j_T}$ & $3.33(31)$ & $-0.0140(50)$ & $0.067(11)$ & $0.532(11)$ & $2.52(21)$ &  & $1.27(15)$ \\
+\hline
+$e^{-c(b_LP_L)^2}$ & $e^{-d|\vect b|}$ & $6.64(49)$ & $-0.00123(54)$ & $0.627(17)$ & $0.530(11)$ &  &  & $1.26(15)$ \\
+\hline
+$e^{-c(b_LP_L)^2}$ & $e^{-d\,b^2}$ & $2.09(14)$ & $-0.00169(68)$ & $0.0860(32)$ & $0.530(11)$ &  &  & $1.91(19)$ \\
+\hline
+$e^{-c(b_LP_L)^2}$ & $(1+d\,b^2)^{-j_T}$ & $3.04(25)$ & $-0.00102(58)$ & $0.0546(98)$ & $0.530(11)$ & $2.73(30)$ &  & $1.29(15)$ \\
+\hline
+$[1+c(b_LP_L)^2]^{-j}$ & $e^{-d|\vect b|}$ & $6.78(51)$ & $0.017(13)$ & $0.636(18)$ & $0.530(11)$ & $-0.16(10)$ &  & $1.25(15)$ \\
+\hline
+$[1+c(b_LP_L)^2]^{-j}$ & $e^{-d\,b^2}$ & $2.10(14)$ & $-0.00359(28)$ & $0.0869(31)$ & $0.529(11)$ & $0.50(18)$ &  & $1.90(19)$ \\
+\hline
+$[1+c(b_LP_L)^2]^{-j}$ & $(1+d\,b^2)^{-j_T}$ & $3.32(34)$ & $0.046(64)$ & $0.067(13)$ & $0.532(11)$ & $-0.087(74)$ & $2.52(25)$ & $1.27(15)$ \\
+\hline
+\end{tabular}}
 \footnotesize
 \begin{itemize}
 \item Gaussian transverse profiles fit poorly ($1.90$--$1.95$ against $1.25$--$1.29$).
@@ -312,25 +336,82 @@ $[1+c(b_LP_L)^2]^{-j}$ & $(1+db^2)^{-j_T}$ & $0.046(64)$ & $1.27(15)$ \\
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Separable profiles: $\eta$-dependent $c$ ($P_L=-2$)}
-\small Longitudinal--transverse: E exponential, P power law. Each entry: $c$;\ \ $\chi^2/\mathrm{dof}$.\\[2mm]
-\small\centering\renewcommand{\arraystretch}{1.35}
-\begin{tabular}{lccc}
-\toprule
-$c(\eta)$ & E--E & E--P & P--E \\
-\midrule
-constant & $-0.013(5)$;\ \ $1.25$ & $-0.014(5)$;\ \ $1.27$ & $0.017(13)$;\ \ $1.25$ \\
-$c(1-k_1/\eta)$ & $0.124(22)$;\ \ $1.05$ & $0.124(22)$;\ \ $1.07$ & $0.20(55)$;\ \ $1.09$ \\
-$c(1-k_1/\sqrt\eta)$ & $0.243(40)$;\ \ $1.05$ & $0.243(41)$;\ \ $1.07$ & $0.35(94)$;\ \ $1.08$ \\
-$c(1-k_1/\eta-k_2/\eta^2)$ & $0.150(83)$;\ \ $1.06$ & $0.142(83)$;\ \ $1.08$ & $2.8(96)$;\ \ $1.08$ \\
-cubic in $1/\eta$ & $1.27(59)$;\ \ $1.04$ & $1.29(59)$;\ \ $1.06$ & $0.2(66)\times10^5$;\ \ $1.03$ \\
-\bottomrule
-\end{tabular}
-
-\small
+\begin{frame}{Separable, exponential--exponential: $\eta$-dependent $c$ ($P_L=-2$)}
+\centering\small
+$\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\,e^{-c(\eta)|b_LP_L|}\,e^{-d|\vect b|}$\\[3mm]
+\renewcommand{\arraystretch}{1.5}
+\adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|}
+\hline
+$c(\eta)$ & $a$ & $c$ & $k_1$ & $k_2$ & $k_3$ & $d$ & $f$ & $\chi^2/\mathrm{dof}$ \\
+\hline
+$c$ & $6.76(51)$ & $-0.0126(49)$ &  &  &  & $0.634(18)$ & $0.531(11)$ & $1.25(15)$ \\
+\hline
+$c(1-k_1/\eta)$ & $4.79(40)$ & $0.124(22)$ & $6.08(25)$ &  &  & $0.626(17)$ & $0.473(12)$ & $1.05(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2)$ & $4.78(41)$ & $0.150(83)$ & $7.2(30)$ & $-7(18)$ &  & $0.625(17)$ & $0.472(13)$ & $1.06(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2-k_3/\eta^3)$ & $4.76(40)$ & $1.27(59)$ & $19.73(83)$ & $-134.1(92)$ & $310(26)$ & $0.627(17)$ & $0.471(13)$ & $1.04(14)$ \\
+\hline
+$c(1-k_1/\sqrt{\eta})$ & $4.77(40)$ & $0.243(40)$ & $2.466(52)$ &  &  & $0.625(17)$ & $0.472(12)$ & $1.05(14)$ \\
+\hline
+\end{tabular}}
+\footnotesize
 \begin{itemize}
-\item An $\eta$-dependent $c$ gives $c>0$ in E--E and E--P.
-\item This $c$ is the $\eta\to\infty$ value; for E--E with $c(1-k_1/\eta)$ the effective coefficient runs from about $-0.002$ ($\eta=6$) to $0.05$ ($\eta=10$).
+\item $c>0$ for the $\eta$-dependent forms; $c$ is the $\eta\to\infty$ value.
+\item For $c(1-k_1/\eta)$ the effective coefficient runs from about $-0.002$ ($\eta=6$) to $0.05$ ($\eta=10$).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Separable, power law--exponential: $\eta$-dependent $c$ ($P_L=-2$)}
+\centering\small
+$\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\,[1+c(\eta)(b_LP_L)^2]^{-j}\,e^{-d|\vect b|}$\\[3mm]
+\renewcommand{\arraystretch}{1.5}
+\adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+$c(\eta)$ & $a$ & $c$ & $k_1$ & $k_2$ & $k_3$ & $d$ & $f$ & $j$ & $\chi^2/\mathrm{dof}$ \\
+\hline
+$c$ & $6.78(51)$ & $0.017(13)$ &  &  &  & $0.636(18)$ & $0.530(11)$ & $-0.16(10)$ & $1.25(15)$ \\
+\hline
+$c(1-k_1/\eta)$ & $4.89(42)$ & $0.20(55)$ & $5.95(11)$ &  &  & $0.615(13)$ & $0.480(13)$ & $0.14(26)$ & $1.09(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2)$ & $4.84(42)$ & $2.8(96)$ & $11.5(16)$ & $-33.2(97)$ &  & $0.618(14)$ & $0.477(13)$ & $0.08(10)$ & $1.08(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2-k_3/\eta^3)$ & $4.70(41)$ & $0.2(66)\times10^{5}$ & $20.97(37)$ & $-145.7(46)$ & $335(14)$ & $0.619(17)$ & $0.472(12)$ & $0.04(14)$ & $1.03(14)$ \\
+\hline
+$c(1-k_1/\sqrt{\eta})$ & $4.86(41)$ & $0.35(94)$ & $2.438(24)$ &  &  & $0.615(13)$ & $0.479(13)$ & $0.15(27)$ & $1.08(14)$ \\
+\hline
+\end{tabular}}
+\footnotesize
+\begin{itemize}
+\item $c$ and $j$ are poorly determined.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Separable, exponential--power law: $\eta$-dependent $c$ ($P_L=-2$)}
+\centering\small
+$\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\,e^{-c(\eta)|b_LP_L|}\,(1+d\,b^2)^{-j}$\\[3mm]
+\renewcommand{\arraystretch}{1.5}
+\adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|}
+\hline
+$c(\eta)$ & $a$ & $c$ & $k_1$ & $k_2$ & $k_3$ & $d$ & $f$ & $j$ & $\chi^2/\mathrm{dof}$ \\
+\hline
+$c$ & $3.33(31)$ & $-0.0140(50)$ &  &  &  & $0.067(11)$ & $0.532(11)$ & $2.52(21)$ & $1.27(15)$ \\
+\hline
+$c(1-k_1/\eta)$ & $2.32(23)$ & $0.124(22)$ & $6.12(26)$ &  &  & $0.063(10)$ & $0.473(13)$ & $2.57(22)$ & $1.07(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2)$ & $2.31(23)$ & $0.142(83)$ & $7.0(32)$ & $-5(20)$ &  & $0.062(10)$ & $0.473(13)$ & $2.57(22)$ & $1.08(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2-k_3/\eta^3)$ & $2.31(23)$ & $1.29(59)$ & $19.82(80)$ & $-135.0(89)$ & $313(25)$ & $0.063(10)$ & $0.472(13)$ & $2.55(22)$ & $1.06(14)$ \\
+\hline
+$c(1-k_1/\sqrt{\eta})$ & $2.31(23)$ & $0.243(41)$ & $2.475(54)$ &  &  & $0.062(10)$ & $0.473(13)$ & $2.57(22)$ & $1.07(14)$ \\
+\hline
+\end{tabular}}
+\footnotesize
+\begin{itemize}
+\item As for exponential--exponential, $c>0$ for the $\eta$-dependent forms.
 \end{itemize}
 \end{frame}
 
@@ -348,26 +429,44 @@ One common $f$ for all three amplitudes, full Jackknife covariance. $e^{-f\eta}$
 \end{block}
 \end{frame}
 
-\begin{frame}{Simultaneous separable fits at $P_L=-2$ (selected models)}
-\footnotesize\centering\renewcommand{\arraystretch}{1.45}
-\begin{tabular}{llccc}
-\toprule
-$\tAmp_{2B}^{\text{Re}}$: $L$, $T$, $c(\eta)$ & $c$ in other two & $\chi^2/\mathrm{dof}$ & $c$ of $\tAmp_{2B}^{\text{Im}}$ & $c$ of $\tAmp_{12B}^{\text{Re}}$ \\
-\midrule
-(1) Gaussian, exp., quad. & constant & $2.01(11)$ & $0.367(51)$ & $0.0021(21)$ \\
-(3) exp., exp., quad. & constant & $0.956(75)$ & $-0.001(14)$ & $0.007(14)$ \\
-(6) exp., exp., $1/\eta$ & same $\eta$ form & $0.893(73)$ & $0.124(29)$ & $0.060(60)$ \\
-(9) exp., power, $1/\eta$ & constant & $0.926(75)$ & $0.006(13)$ & $-0.011(16)$ \\
-(12) exp., power, $1/\sqrt\eta$ & same $\eta$ form & $0.879(73)$ & $0.235(49)$ & $0.092(74)$ \\
-\midrule Coupled power law ($c>d$ imposed) & constant & $1.197(85)$ & $0.1346(69)$ & $0.0769(54)$ \\
-\bottomrule
-\end{tabular}
-
-\small
+\begin{frame}{Simultaneous separable fits at $P_L=-2$: all 12 models}
+\centering\small
+\renewcommand{\arraystretch}{1.2}
+\adjustbox{max width=\textwidth,max totalheight=0.58\textheight}{%
+\begin{tabular}{|c|l|c|c|c|c|}
+\hline
+\# & $\tAmp_{2B}^{\text{Re}}$ & $c$ in $\tAmp_{2B}^{\text{Im}}$, $\tAmp_{12B}^{\text{Re}}$ & $\chi^2/\text{dof}$ & $c$ of $\tAmp_{2B}^{\text{Im}}$ & $c$ of $\tAmp_{12B}^{\text{Re}}$ \\
+\hline
+(1) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta-k_2/\eta^2)\,(P\!\cdot\! b)^2]\,e^{-d|\vect b|}$ & constant & $2.01(11)$ & $0.367(51)$ & $0.0021(21)$ \\
+\hline
+(2) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta-k_2/\eta^2)\,(P\!\cdot\! b)^2]\,(1+d\,b^2)^{-j}$ & constant & $1.98(11)$ & $0.346(43)$ & $0.0002(19)$ \\
+\hline
+(3) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta-k_2/\eta^2)\,|P\!\cdot\! b|]\,e^{-d|\vect b|}$ & constant & $0.956(75)$ & $-0.001(14)$ & $0.007(14)$ \\
+\hline
+(4) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta)\,|P\!\cdot\! b|]\,e^{-d|\vect b|}$ & constant & $0.944(75)$ & $-0.001(14)$ & $0.007(14)$ \\
+\hline
+(5) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\sqrt{\eta})\,|P\!\cdot\! b|]\,e^{-d|\vect b|}$ & constant & $0.944(75)$ & $-0.001(14)$ & $0.007(14)$ \\
+\hline
+(6) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta)\,|P\!\cdot\! b|]\,e^{-d|\vect b|}$ & same $\eta$ dependence & $0.893(73)$ & $0.124(29)$ & $0.060(60)$ \\
+\hline
+(7) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\sqrt{\eta})\,|P\!\cdot\! b|]\,e^{-d|\vect b|}$ & same $\eta$ dependence & $0.890(73)$ & $0.236(48)$ & $0.094(86)$ \\
+\hline
+(8) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta-k_2/\eta^2)\,|P\!\cdot\! b|]\,(1+d\,b^2)^{-j}$ & constant & $0.938(75)$ & $0.006(13)$ & $-0.011(16)$ \\
+\hline
+(9) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta)\,|P\!\cdot\! b|]\,(1+d\,b^2)^{-j}$ & constant & $0.926(75)$ & $0.006(13)$ & $-0.011(16)$ \\
+\hline
+(10) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\sqrt{\eta})\,|P\!\cdot\! b|]\,(1+d\,b^2)^{-j}$ & constant & $0.926(75)$ & $0.006(13)$ & $-0.011(16)$ \\
+\hline
+(11) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\eta)\,|P\!\cdot\! b|]\,(1+d\,b^2)^{-j}$ & same $\eta$ dependence & $0.882(73)$ & $0.126(29)$ & $0.059(44)$ \\
+\hline
+(12) & $a\,e^{-f\eta}\,\exp[-c\,(1-k_1/\sqrt{\eta})\,|P\!\cdot\! b|]\,(1+d\,b^2)^{-j}$ & same $\eta$ dependence & $0.879(73)$ & $0.235(49)$ & $0.092(74)$ \\
+\hline
+\end{tabular}}
+\\[1mm]\footnotesize Coupled power law ($c>d$ imposed), for comparison: $\chi^2/\mathrm{dof}=1.197(85)$, $c=0.1346(69)$ ($\tAmp_{2B}^{\text{Im}}$), $0.0769(54)$ ($\tAmp_{12B}^{\text{Re}}$).
+\footnotesize
 \begin{itemize}
-\item Exponential-in-$|P\cdot b|$ models fit well, with \textbf{lower} $\chi^2/\mathrm{dof}$ than the coupled power law.
-\item But $c$ of $\tAmp_{12B}^{\text{Re}}$ is consistent with zero in all of them, so its transform is poorly determined or does not exist.
-\item Model 12: $\tilde f_{1T}^{\perp(1)}(x=0.2)=0.224(116)$. The data do not exclude these forms.
+\item Exponential-in-$|P\cdot b|$ models fit with \textbf{lower} $\chi^2/\mathrm{dof}$ than the coupled power law.
+\item But $c$ of $\tAmp_{12B}^{\text{Re}}$ is consistent with zero in all of them; the data do not exclude these forms.
 \end{itemize}
 \end{frame}
 
@@ -406,40 +505,59 @@ $\tAmp_{2B}^{\text{Re}}$: $L$, $T$, $c(\eta)$ & $c$ in other two & $\chi^2/\math
 \end{frame}
 
 \begin{frame}{$\eta$ dependence of $c$: fits to $\tAmp_{2B}^{\text{Re}}$ alone, all $\eta$}
-\small\centering\renewcommand{\arraystretch}{1.45}
-\begin{tabular}{lcccc}
-\toprule
-$c(\eta)$ & $c$ & $k_1$ & $k_2$ & $\chi^2/\mathrm{dof}$ \\
-\midrule
-$c$ & $-0.0085(31)$ & & & $1.24(15)$ \\
-$c(1-k_1/\eta)$ & $0.046(14)$ & $6.31(36)$ & & $1.12(14)$ \\
-$c(1-k_1/\eta-k_2/\eta^2)$ & $0.054(42)$ & $7.2(40)$ & $-6(25)$ & $1.12(14)$ \\
-$c(1-k_1/\eta+k_2/\sqrt\eta)$ & $0.10(13)$ & $-0.5(77)$ & $-2.7(31)$ & $1.12(14)$ \\
-cubic in $1/\eta$ & $0.85(44)$ & $20.37(52)$ & $-140.2(61)$ & $1.10(14)$ \\
-\bottomrule
-\end{tabular}
-
-\small
+\centering\small
+$\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}\big/\big[1+(d+c(\eta))\,b_L^2+d\,b_T^2\big]^{j}$\\[1mm]
+\renewcommand{\arraystretch}{1.25}
+\adjustbox{max width=\textwidth,max totalheight=0.6\textheight}{%
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|}
+\hline
+$c(\eta)$ & $a$ & $c$ & $d$ & $f$ & $k_1$ & $k_2$ & $k_3$ & $\nu$ & $j$ & $\chi^2/\mathrm{dof}$ \\
+\hline
+$c$ & $3.45(36)$ & $-0.0085(31)$ & $0.075(15)$ & $0.532(11)$ &  &  &  &  & $2.38(21)$ & $1.24(15)$ \\
+\hline
+$c(1-k_1/\eta)$ & $2.48(28)$ & $0.046(14)$ & $0.065(12)$ & $0.485(13)$ & $6.31(36)$ &  &  &  & $2.52(23)$ & $1.12(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2)$ & $2.47(28)$ & $0.054(42)$ & $0.065(12)$ & $0.484(13)$ & $7.2(40)$ & $-6(25)$ &  &  & $2.52(23)$ & $1.12(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2/\eta^2-k_3/\eta^3)$ & $2.48(28)$ & $0.85(44)$ & $0.067(13)$ & $0.482(13)$ & $20.37(52)$ & $-140.2(61)$ & $325(18)$ &  & $2.48(23)$ & $1.10(14)$ \\
+\hline
+$c(1-k_1\ln\eta/\eta)$ & $3.40(35)$ & $-2.86(77)\times10^{-8}$ & $0.076(15)$ & $0.528(11)$ & $-1.08(17)\times10^{6}$ &  &  &  & $2.37(21)$ & $1.23(15)$ \\
+\hline
+$c(1-k_1/\eta-k_2e^{-\nu\eta})$ & $2.49(28)$ & $-6.4(80)\times10^{-7}$ & $0.065(12)$ & $0.485(14)$ & $6.9(75)\times10^{5}$ & $-5.7(60)\times10^{5}$ &  & $0.261(80)$ & $2.52(23)$ & $1.13(14)$ \\
+\hline
+$c(1-k_1/\eta-k_2\ln\eta/\eta)$ & $2.53(28)$ & $-4.7(18)\times10^{-7}$ & $0.065(12)$ & $0.487(13)$ & $-1.13(35)\times10^{6}$ & $6.1(19)\times10^{5}$ &  &  & $2.51(23)$ & $1.13(14)$ \\
+\hline
+$c(1-k_1/\eta+k_2/\sqrt{\eta})$ & $2.47(28)$ & $0.10(13)$ & $0.065(12)$ & $0.484(13)$ & $-0.5(77)$ & $-2.7(31)$ &  &  & $2.52(23)$ & $1.12(14)$ \\
+\hline
+$c(1-k_1/\eta+k_2\ln\eta/\sqrt{\eta})$ & $2.46(28)$ & $0.17(26)$ & $0.065(12)$ & $0.483(13)$ & $1.9(24)$ & $-0.96(53)$ &  &  & $2.52(23)$ & $1.12(14)$ \\
+\hline
+$c\left(1+\dfrac{k_1\sqrt{\eta}}{1+k_2\eta}\right)$ & $2.47(28)$ & $0.093(69)$ & $0.065(12)$ & $0.484(13)$ & $0.0(21)\times10^{7}$ & $0.1(83)\times10^{6}$ &  &  & $2.52(23)$ & $1.12(14)$ \\
+\hline
+\end{tabular}}
+\footnotesize
 \begin{itemize}
 \item A constant $c$ is worse and negative: no Fourier transform.
-\item The $\eta$-dependent forms fit alike, but give a wide range of asymptotic $c$, hence of widths in $x$.
-\item The data alone do not select the form of $c(\eta)$.
+\item The $\eta$-dependent forms mostly fit alike; the data alone do not select the form of $c(\eta)$.
 \end{itemize}
 \end{frame}
 
 \begin{frame}{Four forms of $c(\eta)$, two variants}
-\small\centering\renewcommand{\arraystretch}{1.5}
-\begin{tabular}{ll}
-\toprule
+\centering\small
+\renewcommand{\arraystretch}{1.5}
+\adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
+\begin{tabular}{|l|l|}
+\hline
 Form & $g(\eta)$ in $c\,g(\eta)$ \\
-\midrule
+\hline
 constant & $1$ \\
+\hline
 linear (in $1/\eta$) & $1-k_1/\eta$ \\
+\hline
 square root & $1-k_1/\sqrt\eta$ \\
+\hline
 quadratic (in $1/\eta$) & $1-k_1/\eta-k_2/\eta^2$ \\
-\bottomrule
-\end{tabular}
-
+\hline
+\end{tabular}}
 \small
 \begin{itemize}
 \item \textbf{Variant A:} $g(\eta)$ only in $\tAmp_{2B}^{\text{Re}}$; $c$ constant in $\tAmp_{2B}^{\text{Im}}$ and $\tAmp_{12B}^{\text{Re}}$.
@@ -462,21 +580,30 @@ Quadratic A & Square root A & Quadratic B \\
 \end{frame}
 
 \begin{frame}{Comparison of the seven simultaneous fits ($P_L=-2$)}
-\small\centering\renewcommand{\arraystretch}{1.3}
-\begin{tabular}{llccc}
-\toprule
-Variant & $g(\eta)$ & $\chi^2/\mathrm{dof}$ & $r$ & $r_{0.2}$ \\
-\midrule
-A, B & constant & $2.263(117)$ & $0.401(16)$ & $0.439$ \\
-A & linear & $1.378(91)$ & $0.301(19)$ & $0.436$ \\
-A & square root & $1.185(85)$ & $0.332(18)$ & $0.465$ \\
-\rowcolor{blue!10} A & quadratic & $1.197(85)$ & $0.335(18)$ & $0.553$ \\
-B & linear & $1.256(85)$ & $0.571(14)$ & $0.595$ \\
-B & square root & $1.057(79)$ & $0.597(41)$ & $0.569$ \\
-B & quadratic & $1.078(80)$ & $0.703(59)$ & $0.660$ \\
-\bottomrule
-\end{tabular}
-\footnotesize\[r=\int_{-1}^{0}\!dx\,\tilde f_1^{(0)}\Big/\int_{0}^{1}\!dx\,\tilde f_1^{(0)};\qquad r_{0.2}:\ \text{same with}\ |x|\ge0.2\]
+\centering\small
+\renewcommand{\arraystretch}{1.3}
+\adjustbox{max width=\textwidth,max totalheight=0.5\textheight}{%
+\begin{tabular}{|l|l|c|c|c|c|c|}
+\hline
+Variant & $g(\eta)$ & $\chi^2/\text{dof}$ & $r$ & $r_{0.2}$ & Antiquark fraction & $\Delta\langle k_y\rangle$ (GeV) \\
+\hline
+A & const & $2.263(117)$ & $0.401(16)$ & $0.439$ & $0.077(3)$ & $+0.022(23)$ \\
+\hline
+A & lin & $1.378(91)$ & $0.301(19)$ & $0.436$ & $0.110(3)$ & $-0.062(14)$ \\
+\hline
+A & sqrt & $1.185(85)$ & $0.332(18)$ & $0.465$ & $0.113(4)$ & $-0.058(13)$ \\
+\hline
+A & quad (final) & $1.197(85)$ & $0.335(18)$ & $0.553$ & $0.156(19)$ & $-0.101(14)$ \\
+\hline
+B & lin & $1.256(85)$ & $0.571(14)$ & $0.595$ & $0.138(2)$ & $-0.039(11)$ \\
+\hline
+B & sqrt & $1.057(79)$ & $0.597(41)$ & $0.569$ & $0.132(4)$ & $-0.045(23)$ \\
+\hline
+B & quad & $1.078(80)$ & $0.703(59)$ & $0.660$ & $0.187(18)$ & $-0.119(18)$ \\
+\hline
+\end{tabular}}
+\footnotesize\[r=\int_{-1}^{0}\!dx\,\tilde f_1^{(0)}\Big/\int_{0}^{1}\!dx\,\tilde f_1^{(0)};\qquad r_{0.2}:\ \text{the same ratio over}\ |x|\ge0.2\ \text{(no upper limit)}\]
+\centerline{Antiquark fraction $=\int_{x<-0.2}\tilde f_1^{(0)}\big/\int_{\text{all }x}\tilde f_1^{(0)}$;\quad $\Delta\langle k_y\rangle=\langle k_y\rangle(0.9)-\langle k_y\rangle(0.3)$.}
 
 \footnotesize
 \begin{itemize}
@@ -487,20 +614,20 @@ B & quadratic & $1.078(80)$ & $0.703(59)$ & $0.660$ \\
 \end{frame}
 
 \begin{frame}{Baseline: quadratic A, simultaneous fit at $P_L=-2$}
-\small\centering\renewcommand{\arraystretch}{1.35}
-\begin{tabular}{lccc}
-\toprule
- & $\tAmp_{2B}^{\text{Re}}$ & $\tAmp_{2B}^{\text{Im}}$ & $\tAmp_{12B}^{\text{Re}}$ \\
-\midrule
-$a$ & $3.9833(80)$ & $0.368(12)$ & $0.632(19)$ \\
-$c$ & $0.166(35)$ & $0.1346(69)$ & $0.0769(54)$ \\
-$d$ & $0.1020(46)$ & $0.1305(67)$ & $0.0741(52)$ \\
-$j$ & $2.061(20)$ & $1.141(20)$ & $2.0141(69)$ \\
-$k_1,\ k_2$ & $12.305(14),\ -36.1919(27)$ & --- & --- \\
-$f$ & \multicolumn{3}{c}{$0.5357(66)$ (common)} \\
-\bottomrule
-\end{tabular}
-
+\centering\small
+\renewcommand{\arraystretch}{1.5}
+\adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
+\begin{tabular}{|l|c|l|}
+\hline
+Amplitude & Model Expression & Fitted Values \\
+\hline
+$\tAmp_{2B}^{\text{Re}}$ & $\displaystyle\frac{a\,e^{-f\eta}}{\left[1+\left(d+c\left(1-\frac{k_1}{\eta}-\frac{k_2}{\eta^2}\right)\right)b_L^2+d\,b_T^2\right]^j}$ & \parbox[c]{0.36\textwidth}{\raggedright $a=3.9833(80)$, $c=0.166(35)$, $d=0.1020(46)$, $k_1=12.305(14)$, $k_2=-36.1919(27)$, $j=2.061(20)$, $f=0.5357(66)$} \\
+\hline
+$\tAmp_{2B}^{\text{Im}}$ & $\displaystyle\frac{a\,b_L\,e^{-f\eta}}{\left[1+(c+d)\,b_L^2+d\,b_T^2\right]^j}$ & \parbox[c]{0.36\textwidth}{\raggedright $a=0.368(12)$, $c=0.1346(69)$, $d=0.1305(67)$, $j=1.141(20)$, $f=0.5357(66)$} \\
+\hline
+$\tAmp_{12B}^{\text{Re}}$ & $\displaystyle\frac{-a\,e^{-f\eta}}{\left[1+(c+d)\,b_L^2+d\,b_T^2\right]^j}$ & \parbox[c]{0.36\textwidth}{\raggedright $a=0.632(19)$, $c=0.0769(54)$, $d=0.0741(52)$, $j=2.0141(69)$, $f=0.5357(66)$} \\
+\hline
+\end{tabular}}
 \small
 \begin{itemize}
 \item $\chi^2/\mathrm{dof}=1.197(85)$. Gaussian priors; $k_1,k_2$ are set mainly by the priors.

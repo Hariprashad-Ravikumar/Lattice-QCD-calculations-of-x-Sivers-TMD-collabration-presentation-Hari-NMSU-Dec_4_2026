@@ -476,31 +476,54 @@ $c\left(1+\dfrac{k_1\sqrt{\eta}}{1+k_2\eta}\right)$ & $2.47(28)$ & $0.023(17)$ &
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Four forms of $c(\eta)$, two variants}
+\begin{frame}{Coupled power law: four forms of $c(\eta)$, two variants}
 \centering\small
-\renewcommand{\arraystretch}{1.5}
-\adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
+\vspace{-2mm}
+\begin{align*}
+\tAmp_{2B}^{\text{Re}}&=\frac{a\,e^{-f\eta}}{[1+c\,g(\eta)\,(P\!\cdot\! b)^2+d\,b^2]^{j}}\\
+\tAmp_{2B}^{\text{Im}}&=\frac{a''\,(P\!\cdot\! b)\,e^{-f\eta}}{[1+c''g''(\eta)\,(P\!\cdot\! b)^2+d''b^2]^{j''}}\\
+\tAmp_{12B}^{\text{Re}}&=\frac{-a'\,e^{-f\eta}}{[1+c'g'(\eta)\,(P\!\cdot\! b)^2+d'b^2]^{j'}}
+\end{align*}
+\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{ll}
 \toprule
-Form & $g(\eta)$ in $c\,g(\eta)$ \\
+Form & $g(\eta)$ \\
 \midrule
 constant & $1$ \\
 linear (in $1/\eta$) & $1-k_1/\eta$ \\
 square root & $1-k_1/\sqrt\eta$ \\
 quadratic (in $1/\eta$) & $1-k_1/\eta-k_2/\eta^2$ \\
 \bottomrule
-\end{tabular}}
-\small
+\end{tabular}
 \begin{itemize}
-\item \textbf{Variant A:} $g(\eta)$ only in $\tAmp_{2B}^{\text{Re}}$; $c$ constant in $\tAmp_{2B}^{\text{Im}}$ and $\tAmp_{12B}^{\text{Re}}$.
-\item \textbf{Variant B:} the same form of $g$ in all three amplitudes, each with its own $c$ and $k_i$.
+\item \textbf{Variant A:} the same form of $g$ in all three amplitudes ($g'$, $g''$ with their own $k_i$).
+\item \textbf{Variant B:} $g(\eta)$ only in $\tAmp_{2B}^{\text{Re}}$; $g'=g''=1$.
 \item Constant A and B coincide: seven distinct simultaneous fits, each with a common $f$.
 \end{itemize}
 \end{frame}
 
+\begin{frame}{Simultaneous coupled power-law fits at $P_L=-2$: all 7 models}
+\centering\small
+\renewcommand{\arraystretch}{1.4}
+\adjustbox{max width=\textwidth,max totalheight=0.7\textheight}{%
+\begin{tabular}{clcccc}
+\toprule
+\# & $\tAmp_{2B}^{\text{Re}}$ & $c$ in $\tAmp_{2B}^{\text{Im}}$, $\tAmp_{12B}^{\text{Re}}$ & $\chi^2/\text{dof}$ & $c$ of $\tAmp_{2B}^{\text{Im}}$ & $c$ of $\tAmp_{12B}^{\text{Re}}$ \\
+\midrule
+(13) & $a\,e^{-f\eta}\,[1+c\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & constant & $2.26(12)$ & $0.0245(11)$ & $0.0151(11)$ \\
+(14) & $a\,e^{-f\eta}\,[1+c\,(1-k_1/\eta)\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & same $\eta$ dependence & $1.256(85)$ & $0.0701(18)$ & $0.0286(15)$ \\
+(15) & $a\,e^{-f\eta}\,[1+c\,(1-k_1/\sqrt{\eta})\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & same $\eta$ dependence & $1.057(79)$ & $0.079(16)$ & $0.0262(17)$ \\
+(16) & $a\,e^{-f\eta}\,[1+c\,(1-k_1/\eta-k_2/\eta^2)\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & same $\eta$ dependence & $1.078(80)$ & $0.155(59)$ & $0.0267(21)$ \\
+(17) & $a\,e^{-f\eta}\,[1+c\,(1-k_1/\eta)\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & constant & $1.378(91)$ & $0.0402(21)$ & $0.0216(16)$ \\
+(18) & $a\,e^{-f\eta}\,[1+c\,(1-k_1/\sqrt{\eta})\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & constant & $1.185(85)$ & $0.0354(18)$ & $0.0198(14)$ \\
+(19) & $a\,e^{-f\eta}\,[1+c\,(1-k_1/\eta-k_2/\eta^2)\,(P\!\cdot\! b)^2+d\,b^2]^{-j}$ & constant & $1.197(85)$ & $0.0337(17)$ & $0.0192(14)$ \\
+\bottomrule
+\end{tabular}}
+\end{frame}
+
 \begin{frame}{Variant A against B: $\tilde f_1^{(0)}(x)$ and the Sivers shift ($b^2=9a^2$)}
 \centering\small\setlength{\tabcolsep}{2pt}\begin{tabular}{ccc}
-Quadratic A & Square root A & Quadratic B \\
+Quadratic B & Square root B & Quadratic A \\
 \includegraphics[trim=670 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_A.pdf} &
 \includegraphics[trim=670 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_sqrt_A.pdf} &
 \includegraphics[trim=670 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_B.pdf}\\
@@ -508,7 +531,7 @@ Quadratic A & Square root A & Quadratic B \\
 \includegraphics[trim=328 0 339 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_sqrt_A.pdf} &
 \includegraphics[trim=328 0 339 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_B.pdf}
 \end{tabular}
-\\[1mm]\footnotesize B has more weight at $x<0$ (antiquarks) relative to $x>0$. In A, the sharp step at $x\approx0$ comes from $\tAmp_{2B}^{\text{Im}}$. Vertical scales differ.
+\\[1mm]\footnotesize A has more weight at $x<0$ (antiquarks) relative to $x>0$. In B, the sharp step at $x\approx0$ comes from $\tAmp_{2B}^{\text{Im}}$. Vertical scales differ.
 \end{frame}
 
 \begin{frame}{Comparison of the seven simultaneous fits ($P_L=-2$)}
@@ -519,13 +542,13 @@ Quadratic A & Square root A & Quadratic B \\
 \toprule
 Variant & $g(\eta)$ & $\chi^2/\text{dof}$ & $r$ & $r_{0.2}$ & Antiquark fraction & $\Delta\langle k_y\rangle$ (GeV) \\
 \midrule
-A & const & $2.263(117)$ & $0.401(16)$ & $0.439$ & $0.077(3)$ & $+0.022(23)$ \\
-A & lin & $1.378(91)$ & $0.301(19)$ & $0.436$ & $0.110(3)$ & $-0.062(14)$ \\
-A & sqrt & $1.185(85)$ & $0.332(18)$ & $0.465$ & $0.113(4)$ & $-0.058(13)$ \\
-A & quad (final) & $1.197(85)$ & $0.335(18)$ & $0.553$ & $0.156(19)$ & $-0.101(14)$ \\
-B & lin & $1.256(85)$ & $0.571(14)$ & $0.595$ & $0.138(2)$ & $-0.039(11)$ \\
-B & sqrt & $1.057(79)$ & $0.597(41)$ & $0.569$ & $0.132(4)$ & $-0.045(23)$ \\
-B & quad & $1.078(80)$ & $0.703(59)$ & $0.660$ & $0.187(18)$ & $-0.119(18)$ \\
+--- & const & $2.263(117)$ & $0.401(16)$ & $0.439$ & $0.077(3)$ & $+0.022(23)$ \\
+A & lin & $1.256(85)$ & $0.571(14)$ & $0.595$ & $0.138(2)$ & $-0.039(11)$ \\
+A & sqrt & $1.057(79)$ & $0.597(41)$ & $0.569$ & $0.132(4)$ & $-0.045(23)$ \\
+A & quad & $1.078(80)$ & $0.703(59)$ & $0.660$ & $0.187(18)$ & $-0.119(18)$ \\
+B & lin & $1.378(91)$ & $0.301(19)$ & $0.436$ & $0.110(3)$ & $-0.062(14)$ \\
+B & sqrt & $1.185(85)$ & $0.332(18)$ & $0.465$ & $0.113(4)$ & $-0.058(13)$ \\
+B & quad (final) & $1.197(85)$ & $0.335(18)$ & $0.553$ & $0.156(19)$ & $-0.101(14)$ \\
 \bottomrule
 \end{tabular}}
 \footnotesize\[r=\int_{-1}^{0}\!dx\,\tilde f_1^{(0)}\Big/\int_{0}^{1}\!dx\,\tilde f_1^{(0)};\qquad r_{0.2}:\ \text{the same ratio over}\ |x|\ge0.2\ \text{(no upper limit)}\]
@@ -533,13 +556,13 @@ B & quad & $1.078(80)$ & $0.703(59)$ & $0.660$ & $0.187(18)$ & $-0.119(18)$ \\
 
 \footnotesize
 \begin{itemize}
-\item \textbf{Variant B fits somewhat better} than A for every form.
-\item We choose A because of the smaller $r$ (small antiquark contribution expected); much of the difference comes from $|x|\lesssim0.2$.
+\item \textbf{Variant A fits somewhat better} than B for every form.
+\item We choose B because of the smaller $r$ (small antiquark contribution expected); much of the difference comes from $|x|\lesssim0.2$.
 \item Constant $c$ is clearly worse.
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Baseline: quadratic A, simultaneous fit at $P_L=-2$}
+\begin{frame}{Baseline: quadratic B, simultaneous fit at $P_L=-2$}
 \centering\small
 \renewcommand{\arraystretch}{1.5}
 \adjustbox{max width=\textwidth,max totalheight=0.66\textheight}{%
@@ -555,7 +578,7 @@ $\tAmp_{12B}^{\text{Re}}$ & $\displaystyle\frac{-a\,e^{-f\eta}}{\left[1+c\,(P\!\
 \small
 \begin{itemize}
 \item $\chi^2/\mathrm{dof}=1.197(85)$. Gaussian priors; $k_1,k_2$ are set mainly by the priors.
-\item Square root A is equivalent in $\chi^2/\mathrm{dof}$ and $r$: the spread among forms is a model systematic.
+\item Square root B is equivalent in $\chi^2/\mathrm{dof}$ and $r$: the spread among forms is a model systematic.
 \end{itemize}
 \end{frame}
 

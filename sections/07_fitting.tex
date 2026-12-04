@@ -370,13 +370,25 @@ $c(1-k_1/\sqrt{\eta})$ & $2.31(23)$ & $0.243(41)$ & $2.475(54)$ &  &  & $0.062(1
 \end{frame}
 
 \begin{frame}{Carrying the better-determined forms to all three amplitudes}
-\small
+\footnotesize
 \begin{block}{Selection on $\tAmp_{2B}^{\text{Re}}$}
-Keep E--E and E--P with $c(1-k_1/\eta)$ and $c(1-k_1/\sqrt\eta)$; also keep $c(1-k_1/\eta-k_2/\eta^2)$ (less well determined: $c=0.150(83)$). Drop the cubic form and P--E.
+\vspace{-2mm}
+\begin{align*}
+\text{E--E:}\quad \tAmp_{2B}^{\text{Re}}&=a\,e^{-f\eta}\,e^{-c\,g(\eta)\,|b_LP_L|}\,e^{-d|\vect b|}, &
+\text{E--P:}\quad \tAmp_{2B}^{\text{Re}}&=a\,e^{-f\eta}\,e^{-c\,g(\eta)\,|b_LP_L|}\,(1+d\,b^2)^{-j}
+\end{align*}
+Better determined: $g(\eta)=1-k_1/\eta$ \ and \ $g(\eta)=1-k_1/\sqrt{\eta}$.\\
+Also kept, as the form of the final model but less well determined: $g(\eta)=1-k_1/\eta-k_2/\eta^2$.\\
+A Gaussian in $P\cdot b$ (quadratic form) is also fitted for comparison.
 \end{block}
-\begin{block}{Same profiles for the other two amplitudes, following their parity in $P\cdot b$}
-\[\tAmp_{2B}^{\text{Re}}=a\,e^{-f\eta}LT,\qquad \tAmp_{2B}^{\text{Im}}=a''\,(b_LP_L)\,e^{-f\eta}L''T'',\qquad \tAmp_{12B}^{\text{Re}}=-a'\,e^{-f\eta}L'T'\]
-$\tAmp_{2B}^{\text{Re}}$, $\tAmp_{12B}^{\text{Re}}$ even and $\tAmp_{2B}^{\text{Im}}$ odd in $P\cdot b$. In the two added amplitudes $c$ is either constant or has the same $\eta$ form.
+\begin{block}{All three amplitudes, following their parity in $P\cdot b$}
+\vspace{-2mm}
+\begin{align*}
+\tAmp_{2B}^{\text{Re}}&=a\,e^{-f\eta}\,e^{-c\,g(\eta)\,|b_LP_L|}\;T && \text{(even)}\\
+\tAmp_{2B}^{\text{Im}}&=a''\,(b_LP_L)\,e^{-f\eta}\,e^{-c''g''(\eta)\,|b_LP_L|}\;T'' && \text{(odd)}\\
+\tAmp_{12B}^{\text{Re}}&=-a'\,e^{-f\eta}\,e^{-c'g'(\eta)\,|b_LP_L|}\;T' && \text{(even)}
+\end{align*}
+$T=e^{-d|\vect b|}$ or $(1+d\,b^2)^{-j}$. $g'$, $g''$ are either $1$ or the same form as $g$ with their own $k_i$ (the latter fitted only for the linear and square-root forms). Each amplitude has its own $a$, $c$, $d$ (and $j$).
 \end{block}
 \begin{block}{Simultaneous fit}
 One common $f$ for all three amplitudes, full Jackknife covariance. $e^{-f\eta}$ cancels in the Sivers ratio.

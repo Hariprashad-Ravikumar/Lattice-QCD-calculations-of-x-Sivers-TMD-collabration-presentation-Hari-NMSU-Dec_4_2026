@@ -14,6 +14,18 @@
   Right: Sivers shift $\langle k_y\rangle_{TU}$ and $x\langle k_y\rangle_{TU}$ for the same momenta and $|b_T|$, restricted to $x\ge0$.}
 \end{frame}
 
+\begin{frame}{How the $\zetahat\to\infty$ extrapolation is done}
+\begin{itemize}
+\item Baseline model (19), fitted simultaneously at each of $P_L=-2,-3,-4$ ($1/\zetahat=3.40,\,1.85,\,1.27$).
+\item Extrapolated: the parameters $a$, $c$, $d$, $j$ of the three amplitudes (12 in total).
+\item Before the fit: $c\to c/P_L^2$ in all three amplitudes, and $a\to a/P_L$ in $\tAmp_{2B}^{\text{Im}}$.
+\item Each parameter $p$ is fitted to
+\[p(\zetahat)=p_0+\frac{p_1}{\zetahat^{2}}\]
+\item One fit per Jackknife sample, using the Jackknife covariance between the three momenta.
+\item The intercepts $p_0$ give the amplitudes at $\zetahat\to\infty$ (with $\eta\to\infty$).
+\end{itemize}
+\end{frame}
+
 \begin{frame}{Extrapolation $\zetahat\to\infty$}
   \centering
   \includegraphics[height=0.68\textheight]{Param_Extrapolations_1byZetahat_sq_P234_bmin3_eta610_b29.0.pdf}\\
@@ -30,6 +42,12 @@
   \centering
   \includegraphics[width=\linewidth,height=0.6\textheight,keepaspectratio]{Extrapolated_AmpLevel_P234_Sivers_1_over_zetahat_sq_bmin3_eta610_b29.0_Sivers.pdf}\\
   {\scriptsize $\langle k_y\rangle_{TU}$ and $x\langle k_y\rangle_{TU}$ built from the extrapolated amplitudes of the previous slide, restricted to the quark region $x\ge0$. Bands: Jackknife uncertainty.}
+\end{frame}
+
+\begin{frame}{Sivers shift at $\zetahat\to\infty$: variant B}
+  \centering
+  \includegraphics[width=0.98\textwidth]{figures/paper/fits_P2/sivers_overlay_zetainf.pdf}\\[2mm]
+  {\small $|b_T|=3a\approx0.34$ fm. Dark band: baseline (19). Bands: Jackknife (statistical) only.}
 \end{frame}
 
 \begin{frame}{Numerical integration of the Fourier transforms at $\zetahat\to\infty$}

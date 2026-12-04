@@ -521,43 +521,52 @@ quadratic (in $1/\eta$) & $1-k_1/\eta-k_2/\eta^2$ \\
 \end{tabular}}
 \end{frame}
 
-\begin{frame}{Variant A against B: $\tilde f_1^{(0)}(x)$ and the Sivers shift ($b^2=9a^2$)}
-\centering\small\setlength{\tabcolsep}{2pt}\begin{tabular}{ccc}
-Quadratic B & Square root B & Quadratic A \\
-\includegraphics[trim=670 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_A.pdf} &
-\includegraphics[trim=670 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_sqrt_A.pdf} &
-\includegraphics[trim=670 287 0 0,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_B.pdf}\\
-\includegraphics[trim=328 0 339 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_A.pdf} &
-\includegraphics[trim=328 0 339 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_sqrt_A.pdf} &
-\includegraphics[trim=328 0 339 287,clip,width=0.245\textwidth]{figures/paper/fits_P2/ft_quad_B.pdf}
-\end{tabular}
-\\[1mm]\footnotesize A has more weight at $x<0$ (antiquarks) relative to $x>0$. In B, the sharp step at $x\approx0$ comes from $\tAmp_{2B}^{\text{Im}}$. Vertical scales differ.
+\begin{frame}{$\tAmp_{2B}^{[x]}$ at $P_L=-2$, $b^2=9a^2$: models (14)--(19)}
+\centering
+\includegraphics[width=0.98\textwidth]{figures/paper/fits_P2/coupled_overlay_ReIm.pdf}
+\\[1mm]\footnotesize (14)--(16): variant A; (17)--(19): variant B. Dark band: baseline (19). Jackknife bands (statistical).
+\end{frame}
+
+\begin{frame}{$\tilde f_1^{(0)}$ and $\tilde f_{1T}^{\perp(1)}$ at $P_L=-2$, $b^2=9a^2$: models (14)--(19)}
+\centering
+\includegraphics[width=0.9\textwidth]{figures/paper/fits_P2/coupled_overlay_f1_f1T.pdf}
+\footnotesize
+\begin{itemize}
+\item Models (14)--(16) give a larger antiquark contribution: $r=0.57$--$0.70$, against $0.30$--$0.34$ for (17)--(19).
+\item $r=\int_{-1}^{0}dx\,\tilde f_1^{(0)}\big/\int_{0}^{1}dx\,\tilde f_1^{(0)}$: ratio of the $x<0$ to the $x>0$ integral of the unpolarized TMD.
+\item $\tilde f_1^{(0)}$, $\tilde f_{1T}^{\perp(1)}$ are unrenormalized (the soft factor does not cancel).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Sivers shift at $P_L=-2$, $b^2=9a^2$: variant B}
+\centering
+\includegraphics[width=0.98\textwidth]{figures/paper/fits_P2/sivers_overlay_PL2.pdf}
+\\[2mm]\small Integrated over $x$: (17) $0.271(16)$, (18) $0.242(14)$, (19) $0.234(14)$ GeV. Jackknife bands (statistical).
 \end{frame}
 
 \begin{frame}{Comparison of the seven simultaneous fits ($P_L=-2$)}
 \centering\small
 \renewcommand{\arraystretch}{1.3}
 \adjustbox{max width=\textwidth,max totalheight=0.5\textheight}{%
-\begin{tabular}{llccccc}
+\begin{tabular}{llcc}
 \toprule
-Variant & $g(\eta)$ & $\chi^2/\text{dof}$ & $r$ & $r_{0.2}$ & Antiquark fraction & $\Delta\langle k_y\rangle$ (GeV) \\
+Variant & $g(\eta)$ & $\chi^2/\text{dof}$ & $r$ \\
 \midrule
---- & const & $2.263(117)$ & $0.401(16)$ & $0.439$ & $0.077(3)$ & $+0.022(23)$ \\
-A & lin & $1.256(85)$ & $0.571(14)$ & $0.595$ & $0.138(2)$ & $-0.039(11)$ \\
-A & sqrt & $1.057(79)$ & $0.597(41)$ & $0.569$ & $0.132(4)$ & $-0.045(23)$ \\
-A & quad & $1.078(80)$ & $0.703(59)$ & $0.660$ & $0.187(18)$ & $-0.119(18)$ \\
-B & lin & $1.378(91)$ & $0.301(19)$ & $0.436$ & $0.110(3)$ & $-0.062(14)$ \\
-B & sqrt & $1.185(85)$ & $0.332(18)$ & $0.465$ & $0.113(4)$ & $-0.058(13)$ \\
-B & quad (final) & $1.197(85)$ & $0.335(18)$ & $0.553$ & $0.156(19)$ & $-0.101(14)$ \\
+--- & const & $2.263(117)$ & $0.401(16)$ \\
+A & lin & $1.256(85)$ & $0.571(14)$ \\
+A & sqrt & $1.057(79)$ & $0.597(41)$ \\
+A & quad & $1.078(80)$ & $0.703(59)$ \\
+B & lin & $1.378(91)$ & $0.301(19)$ \\
+B & sqrt & $1.185(85)$ & $0.332(18)$ \\
+B & quad (final) & $1.197(85)$ & $0.335(18)$ \\
 \bottomrule
 \end{tabular}}
-\footnotesize\[r=\int_{-1}^{0}\!dx\,\tilde f_1^{(0)}\Big/\int_{0}^{1}\!dx\,\tilde f_1^{(0)};\qquad r_{0.2}:\ \text{the same ratio over}\ |x|\ge0.2\ \text{(no upper limit)}\]
-\centerline{Antiquark fraction $=\int_{x<-0.2}\tilde f_1^{(0)}\big/\int_{\text{all }x}\tilde f_1^{(0)}$;\quad $\Delta\langle k_y\rangle=\langle k_y\rangle(0.9)-\langle k_y\rangle(0.3)$.}
+\footnotesize\[r=\int_{-1}^{0}\!dx\,\tilde f_1^{(0)}\Big/\int_{0}^{1}\!dx\,\tilde f_1^{(0)}:\quad x<0\ \text{over}\ x>0\ \text{integral of the unpolarized TMD}\]
 
 \footnotesize
 \begin{itemize}
 \item \textbf{Variant A fits somewhat better} than B for every form.
-\item We choose B because of the smaller $r$ (small antiquark contribution expected); much of the difference comes from $|x|\lesssim0.2$.
+\item We choose B because of the smaller $r$ (small antiquark contribution expected).
 \item Constant $c$ is clearly worse.
 \end{itemize}
 \end{frame}
@@ -590,12 +599,6 @@ $\tAmp_{12B}^{\text{Re}}$ & $\displaystyle\frac{-a\,e^{-f\eta}}{\left[1+c\,(P\!\
 \begin{frame}{$\tilde f_1^{(0)}$ and $\tilde f_{1T}^{\perp(1)}$ at $P_L=-2$, $b^2=9a^2$}
 \centering
 \includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_f1.pdf}\hfill\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_f1T.pdf}
-\end{frame}
-
-\begin{frame}{Sivers shift at $P_L=-2$, $b^2=9a^2$}
-\centering
-\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_ky.pdf}\hfill\includegraphics[width=0.47\textwidth]{figures/paper/fits_P2/xdep_PL2_xky.pdf}
-\\[2mm]\small Integrated over $x$: $0.234(14)$ GeV. Jackknife bands (statistical).
 \end{frame}
 
 \begin{frame}{$P_L=-2$: dependence on $x$ and $b^2/a^2$}

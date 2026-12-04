@@ -193,6 +193,10 @@
 % Defense additions
 \usepackage{appendixnumberbeamer}
 \usepackage{booktabs}
+% Physical Review D table rules: double line at top and bottom, single line under the headings
+\renewcommand{\toprule}{\noalign{\ifnum0=`}\fi\hrule height 0.4pt \vskip 1.6pt \hrule height 0.4pt \vskip 2.5pt \ifnum0=`{\fi}}
+\renewcommand{\midrule}{\noalign{\ifnum0=`}\fi\vskip 2pt \hrule height 0.4pt \vskip 2.5pt \ifnum0=`{\fi}}
+\renewcommand{\bottomrule}{\noalign{\ifnum0=`}\fi\vskip 2pt \hrule height 0.4pt \vskip 1.6pt \hrule height 0.4pt \ifnum0=`{\fi}}
 \usepackage{colortbl}
 \usepackage{adjustbox}
 \usepackage{array}

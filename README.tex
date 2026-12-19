@@ -34,7 +34,7 @@ Department of Physics, New Mexico State University \\}
 \begin{center}
 \section*{Project Summary}
 \end{center}
-This project presents a Python-based simulation framework for investigating $\mathbb{Z}_2$ lattice gauge theories using Monte Carlo methods. It employs Metropolis algorithms to explore phase transitions and gauge field dynamics in various dimensional systems. The work integrates numerical modeling, statistical mechanics, and high-performance computation to extract physical observables such as Wilson loops $\langle W \rangle$ and benchmark them against analytical results. The code base demonstrates applied skills in stochastic sampling, scientific programming, and algorithmic implementations, relevant to domains such as computational physics, data-driven modeling, and probabilistic inference.
+This project is a Python framework for simulating $\mathbb{Z}_2$ lattice gauge theories with Monte Carlo methods. It uses Metropolis algorithms to study phase transitions and gauge field dynamics in systems of several dimensions. Using numerical modeling, statistical mechanics and high-performance computation, it extracts observables such as Wilson loops $\langle W \rangle$ and compares them with analytical results. The code relies on stochastic sampling, scientific programming and algorithm implementation, skills that carry over to computational physics, data-driven modeling and probabilistic inference.
 
 
 
@@ -150,7 +150,7 @@ The lattice regularized quantum expectation value of an observable $\mathcal{O}(
     \item The variation in action $\vartriangle S=S(C')-S(C)$ that would be induced by the change is calculated. 
     \item A pseudo-random number is then selected with a uniform probability distribution between 0 and 1, and: 
     \begin{itemize}
-        \item if $r < e^{-\vartriangle S}$, the change is accepted — the new configuration in the sequence is C'.
+        \item if $r < e^{-\vartriangle S}$, the change is accepted, and the new configuration in the sequence is C'.
         \item if $r > e^{-\vartriangle S},$ the change is rejected and the new configuration is again C.
     \end{itemize}
     \item In the Metropolis procedure, the transitions $P_0(C\longrightarrow C')$ and $P(C\longrightarrow C')$ can be further qualified, for a gauge system, as $P_0(U_{ji}\longrightarrow U_{ji}')$ and $P(U_{ji}\longrightarrow U_{ji}')$, all other $U_{ji}$ being kept fixed. 
